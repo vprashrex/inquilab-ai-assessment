@@ -1,0 +1,385 @@
+================================================================================
+DUPLICATE IDEA DETECTION REPORT
+Embedding: gemini-embedding-2-preview | Judge: gemini-2.5-flash
+RAG threshold: 0.55 | Judge threshold: 80%
+Confirmed duplicates: 20
+================================================================================
+
+─── Match #1 ───
+  Student: इस चश्मे का उद्देश्य दृष्टिहीन से पीड़ित लोगों की जिंदगी को सरल और सुगम बनाना है । यह चश्मा विशेष रूप से डिजाइन किया गया है , जो दृष्टिहीन को कुछ हद तक काम करने में मदद कर सकता है । इसमें तकनीकी विशेषताएं जैसी ध्वनि संकेत और सेंसर का उपयोग किया गया है जो उपयोगकर्ता को आस - पास की वस्तुओं और वातावरण की जानकारी प्रदान करते हैं ।
+  CID: 103191.0 | State: Chhattisgarh | Theme: Smart and Resilient Communities
+  Problem: दृष्टिहीन व्यक्तियों के लिए चश्मा का विकास एक महत्वपूर्ण तकनीकी कदम है । जिसमें अल्ट्रासोनिक सेंसर का उपयोग किया जा रहा है । यह चश्मा उन्हें अपने आस - पास की वस्तुओं का सही आकलन करने में मदद करता है खासकर उन परिस्थितियों में जहां दृष्टि की कमी होती है । अल्ट्रासोनिक सेंसर की मदद से यह चश्मा ध्वनि तरंगों का उपयोग करके वातावरण को समझता है और उपयोगकर्ता को रियल - टाइम से वस्तुओं की स्थिति और दूरी के बारे में सूचित करता है । अल्ट्रासोनिक सेंसर उच्च आवृत्ति वाली ध्वनि तरंगों का उपयोग करते हैं जब यह तरंगे किसी वस्तु से टकराती है तो वह वापस लौट आती है और सेंसर इसे मापता है यह जानकारी उपयोगकर्ता को विभिन्न प्रकार से दी जा सकती है जैसे वाइब्रेशन , ध्वनि संकेत या दोनों के संयोजन के माध्यम से ।
+  Solution: अंधे लोगों के लिए चश्मा बनाने में अल्ट्रासोनिक सेंसर का उपयोग एक उन्नत समाधान हो सकता है । यह चश्मा अल्ट्रासोनिक और इन्फ्रारेड तकनीकों का मिश्रण कर सकता है जिससे उपयोगकर्ता को आस - पास की वस्तुओं की जानकारी मिल सके । अल्ट्रासोनिक सेंसर से उपयोगकर्ता को आवाज या वाइब्रेशन के माध्यम से सूचित करती है । यह चश्मा अंधे लोगों के लिए बेहद फायदेमंद हो सकती है , क्योंकि इससे उन्हें आस - पास के अवरोधों जैसे दीवारों , स्टूल , टेबल्स या चलती गाड़ियों से अवगत कराता है । इसके अलावा यह उन्हें सड़कों पर चलने गंतव्य तक पहुंचाने और रास्ते में आने वाली बाधाओ से बचने में मदद करती है।
+  RAG Score: 0.6382
+
+Matched Innovation #1:
+Title: Intelligent sun glasses for blind
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/intelligent-sun-glasses-for-blind/1010
+Why duplicate: Both the student's idea and this innovation describe smart glasses/goggles for the blind that use echolocation/ultrasonic sensors to detect obstacles and provide haptic feedback (vibration) to the user for navigation.
+Description: Always curious about gadgets Anang first decided to develop an aid that assists blind people when a visually challenged lady asked him for direction. His innovation is a smart assisting aid that helps blind people navigate their surroundings. The goggle uses the principle of echolocation used by bats to detect and locate any obstacle in front of the wearer such as electric poles, sign boards, people etc. and alarms the wearer through vibration. The closer the user gets to an obstacle, the stronger the vibration becomes. Inspired by Dr. APJ Abdul Kalam who always encouraged young students to think innovatively and contribute to the field of science, Anang has a number of other science and technology based projects to his credit as well.
+
+
+─── Match #2 ───
+  Student: Auto clothes protecter Rainwater sensor
+  CID: 950.0 | State: Andhra Pradesh | Theme: Others
+  Problem: This project may give solution to burning problem of drying clothes in rainy season. As iam hosteler I unable to dry my clothes in rainy season
+  Solution: Rain sensor detects rain and sends signals to arduino
+ Arduino activates relay module
+ Relay module control Motor to close/open water resistant cover
+ Clothes are protected form rain
+  RAG Score: 0.6117
+
+Matched Innovation #1:
+Title: Automatic system to draw back clothes hung for drying during rain
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/Automatic-system-to-draw-back-clothes-hung-for-drying-during-rain/402
+Why duplicate: Both innovations describe an automatic system using a rain/moisture sensor to detect rain, which then triggers a motor to activate a protective mechanism (water-resistant cover or pulling in a clothesline) to shield clothes from rain.
+Description: IGNITE 2009 award What’s the Big Idea? An automated cloth-line that pulls clothes inside when it rains. How does it Work? The clothesline has a motorized system that works on sensors.  The motor has wires that are immersed in salt.  When it rains, the salt absorbs moisture to conduct electricity.  This triggers the motor.  It then pulls the rope inside on which clothes are hung, saving women an additional chore. Piyush came up with this idea when he saw his mother taking clothes off and putting them back on the clothesline many times in a day, especially in the rainy season. On Winning IGNITE Getting the IGNITE award from Dr Kalam was a big achievement for Piyush. “I remember that the result came out on ‘Dhanteras’.  My father was so happy that he couldn’t stop crying.  Reporters took my interview.  My friends and relatives came to our house to congratulate me. I felt like a celebrity.  But the best part was that all the teachers in my school were very happy, and they would come to my classroom to ask about the idea.  So, we had no studies for almost two-three days,” Piyush shares with a grin. Support from Family Piyush is a younger brother to four sisters, three of whom are married.   He lost his mother to cancer a couple of years back.  His parents often travelled to different cities for treatment.  His sisters were a big support to him during that difficult time. He explains, “We have a bicycle shop. Whenever my father was not there, I had to open the shop and manage it.  I could take care of the shop by myself since I was 12 but my sisters helped me a lot.” After class 12, he did not want to leave his father alone.  It was only on his sisters’ insistence that he went to Delhi for further studies. Just for Fun Since class 6 th , Piyush had to miss school frequently to take care of the shop.  He looked forward to days when he went to school.  “Sitting in the shop and dealing with customers was boring, so going to school was fun,” he says. He had many friends there who helped him with notes and his Principal was also very supportive.  However, he was a mischievous child who was forever getting into a scrape.  “I was often threatened that my father will be called to school.  But he was usually not around, so I wouldn’t get too worried about that,” he shares laughingly. However, he mend his ways and went on to become the Head boy of his school. He is also a good photographer.  In 2010, he won a photography competition for school children organized by NCERT.  “My father gifted me a camera in 2007.  Back then, I only took photographs of family functions.  But slowly, I got hooked on to photography and started taking outdoor shots of nature,” he says.  In fact, his winning photograph for the competition was also that of a peacock. Awards & Accolades Apart from winning IGNITE, Piyush has got a huge number of awards.  He holds the Golden Book of World Record for his idea of an automated cloth-line.  He was also an India Book Of Records holder in 2012, again for the same idea.  He was also a Gold Medalist in the National Cyber Olympiad in 2008. Note:  Piyush won IGNITE 2009 when he was in class 11.  NIF made a basic prototype based on his idea and also filed an application(157/DEL/2012) for a patent in his name.  Later, he also participated in the Innovations’ Exhibition at President House in 2010.  Piyush is currently doing graduation in commerce from Delhi University.
+
+
+─── Match #3 ───
+  Student: स्मार्ट गैस सिलेंडर
+  CID: 2428.0 | State: Rajasthan | Theme: Quality Education
+  Problem: हमारी समस्या यह है कि कई बार लोगों के घर में सिलेंडर खत्म हो जाता है तो और उस वक्त दूसरे घर से लाने में दिक्कत होती है इस विषय पर है।
+  Solution: इस समस्या का सुझाव हमने बहुत अच्छी तरीके से की है। हमारी टीम ने सिलेंडर के ऊपर एक मीटर लगाया है। उस मीटर से पता चलता रहे की सिलेंडर के अंदर कितनी गैस बाकी है इससे बहुत सारे घरों के अंदर मदद भी होगी मदद इसलिए होगी कि जब उनके के घर में सिलेंडर खत्म होने वाला होगा तो वह लोग पहले से ही एक सिलेंडर खरीद लेंगे।अतः यह हमारी समस्या का सुझाव है।
+  RAG Score: 0.5975
+
+Matched Innovation #1:
+Title: LPG Exhausting Indicator
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/LPG-Exhausting-Indicator/413
+Why duplicate: Both innovations propose a device attached to an LPG cylinder to monitor the gas level and provide an indication (a meter or a signal) to the user, thereby addressing the problem of unexpected gas exhaustion.
+Description: An electronic device that informs the user that the LPG in the gas cylinder is going to exhaust. When the weight of the cyclinder decreases beyond a certain fixed weight, the signal gets activated
+
+
+─── Match #4 ───
+  Student: women friendly web remover stick.
+  CID: 6709.0 | State: Telangana | Theme: Economic Empowerment
+  Problem: సాధారణంగా మనం చూసినట్లయితే మన ఇండ్లలో సీలింగ్లలో ఏర్పడే బల్లి పాతరను వెబ్ రిమూవర్ స్టిక్ తో తొలగించినప్పుడు ఆ బల్లి పాతర మన కళ్ళల్లో పడుతుంది. అలాగే చర్మం మీద పడి దురద లేస్తుంది. అంతేకాకుండా ఎక్కువ సమయం పాటు మనము తీయడానికి ప్రయత్నించినప్పుడు చేతులు కూడా నొప్పులు పెడతాయి.
+  Solution: women friendly web remover stick.
+  సాధారణంగా మనం చూసినట్లయితే మన ఇండ్లలో సీలింగ్లలో ఏర్పడే బల్లి పాతరను వెబ్ రిమూవర్ స్టిక్ తో తొలగించినప్పుడు ఆ బల్లి పాతర మన కళ్ళల్లో పడుతుంది. అలాగే చర్మం మీద పడి దురద లేస్తుంది. అంతేకాకుండా ఎక్కువ సమయం పాటు మనము తీయడానికి ప్రయత్నించినప్పుడు చేతులు కూడా నొప్పులు పెడతాయి. ఈ సమస్యకు పరిష్కారంగా మేము ఉమెన్ ఫ్రెండ్లీ వెబ్ రిమూవర్ స్టిక్ తయారు చేసాము. మోటార్ సహాయంతో వేబ్ రిమూవర్ తిరుగుతుంది ఇది తిరిగినప్పుడు పడే బల్లి పాతర అంతా మన మీద పడకుండా మధ్యలో ఒక అంబ్రెల్లా ఉంచడం జరిగింది. ఈ అంబ్రెల్లా బల్లి పాతరను కలెక్ట్ చేసుకుంటుంది అంటే మన మీద పడకుండా చూస్తుంది. దీని ఈజీగా తక్కువ ఖర్చుతో తయారు చేయవచ్చు సులభంగా వినియోగించవచ్చు.
+  RAG Score: 0.6009
+
+Matched Innovation #1:
+Title: Modified broom with dust collector for cleaning ceiling
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/modified-broom-with-dust-collector-for-cleaning-ceiling/1119
+Why duplicate: Both innovations propose using an umbrella-shaped attachment to collect dust/debris that falls while cleaning the ceiling, preventing it from falling on the user.
+Description: While cleaning the ceiling with a broom, the dust falls on the person cleaning and on the ground. The idea is to have a broom with an inverted umbrella shaped attachment for collecting dust so that dust doesn’t fall on the person or ground, and can be easily collected. Swadha’s interests include swimming, playing badminton, software coding, painting and reading and he wants to become an innovator/ scientist. –– loves to spend time in the lap of the nature – strolling in the forest and swimming in the river. He wants to become a space scientist.
+
+
+─── Match #5 ───
+  Student: techer friendly duster
+  CID: 7334.0 | State: Telangana | Theme: Economic Empowerment
+  Problem: సాధారణంగా పాఠశాలలో మా టీచర్లు బోర్డును తుడిసేటప్పుడు చాక్ పీస్ డస్ట్ ముందు వరుసలో కూర్చున్న విద్యార్థుల మీద,కళ్ళల్లో పడుతుంది. దీనివల్ల కళ్ళల్లో మంట అలాగే ఎలర్జీ వచ్చే అవకాశం ఉంది
+  Solution: సాధారణంగా పాఠశాలలో మా టీచర్లు బోర్డును తుడిసేటప్పుడు చాక్ పీస్ డస్ట్ ముందు వరుసలో కూర్చున్న విద్యార్థుల మీద,కళ్ళల్లో పడుతుంది. దీనివల్ల కళ్ళల్లో మంట అలాగే ఎలర్జీ వచ్చే అవకాశం ఉంది. దీనికి పరిష్కారంగా ఈ ప్రాజెక్టును తయారు చేయడం జరిగింది. ఒక స్టిక్ తీసుకొని దానికి ఒక చివర్ల డస్టర్ నుంచి,మధ్యలో ఆ డస్ట్ ను కలెక్ట్ చేసుకోవడానికి ఒక బాక్స్ నుంచడం జరిగింది. టీచర్స్ బోర్డును తుడుపేసేటప్పుడు ఆ డస్ట్ అంతా ఆ బాక్స్ లో పడుతుంది కాబట్టి విద్యార్థులకు ఇలాంటి ఇబ్బంది కలగదు.
+  RAG Score: 0.585
+
+Matched Innovation #1:
+Title: Modified broom with dust collector for cleaning ceiling
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/modified-broom-with-dust-collector-for-cleaning-ceiling/1119
+Why duplicate: Both innovations describe a cleaning tool (duster/broom) with an integrated physical attachment (box/inverted umbrella) designed to immediately collect dust during the cleaning process, preventing it from falling.
+Description: While cleaning the ceiling with a broom, the dust falls on the person cleaning and on the ground. The idea is to have a broom with an inverted umbrella shaped attachment for collecting dust so that dust doesn’t fall on the person or ground, and can be easily collected. Swadha’s interests include swimming, playing badminton, software coding, painting and reading and he wants to become an innovator/ scientist. –– loves to spend time in the lap of the nature – strolling in the forest and swimming in the river. He wants to become a space scientist.
+
+
+─── Match #6 ───
+  Student: గడ్డి కోసే యంత్రం
+  CID: 40769.0 | State: Telangana | Theme: Agriculture and Rural Development
+  Problem: పశువులకు గడ్డి కోయడం లో ఇబ్బందులు
+  Solution: ఒక మోటార్ కు బ్లేడ్ పెట్టి గడ్డిని కొస్తం
+  RAG Score: 0.6015
+
+Matched Innovation #1:
+Title: Low cost grass and leaf cutting machine
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/low-cost-grass-and-leaf-cutting-machine/840
+Why duplicate: Both the student's solution and this innovation propose the same core mechanism: a machine designed to cut grass using a blade and motor, for the purpose of cutting grass.
+Description: Sapir and Klishan have proposed a hand-held cutting machine for grass and leaves. This machine can be carried easily and used anywhere. When the duo is not innovating, they are thinking about innovation. Both Sapir and Klishanspend all of their time creating unique products that can be useful for people. "I want to develop as many models of scienceas possible. I want to help people with my innovations and keep on thinking about how new products can be created to make people's lives easier," says Sapir, whose mother is a daily wager and father is a farmer. He has a brother who is studying. When Klishan was in class XII, he was cutting grass with a friend when he thought of the idea of a hand-held grass cutting device. "We do not have many facilities or laboratories in our village to carry out experiments. But I want to become a scientist when I grow up and create more innovations in future," says Klishan, who has two sisters.
+
+
+─── Match #7 ───
+  Student: Gas Quantity And Leakage detecting device
+  CID: 25907.0 | State: Karnataka | Theme: Others
+  Problem: ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಬಳಸುವಾಗ ಗ್ಯಾಸ್ ಸಿಲಿಂಡರನಲ್ಲಿ ಖಾಲಿ ಆಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಗೊತ್ತಾಗುವುದಿಲ್ಲ ಹಾಗೂ ಅ ಅನಿಲಸೋರಿಕೆಯಾಗುವುದು ತಿಳಿಯದಿರುವುದು
+  Solution: ಈ ಉತ್ಪನ್ನವು ಿಲಿಂಡರ್‌ನಲ್ಲಿ ಖಾಲಿಯಾಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಹಾಗೂ ಸೋರಿಕೆಯನ್ನು ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆ ತಯಾರಿಸಲಾಗಿದೆ
+ ಉತ್ಪನ್ನದ ಕಾರ್ಯವಿಧಾನ
+ ಲೋಡ್ ಮೌಂಟ್ ಮೇಲೆಸಿಲಿಂಡರಿಟ್ಟಾಗ ಅದರ ಕೆಳಗಿರುವ ಲೊಡ್ ಸೇಲ್ ಒತ್ತಡವನ್ನು HX711amplifier ಗೆ ಕಳುಹಿಸುತ್ತದೆಅಲ್ಲಿಂದ aurdino nano ಗೆ ಕಳುಹಿಸಿದರೆ ಅದು ವಿದ್ಯುತ್ ಸಂಕೇತಗಳಾಗಿ ಪರಿವರ್ತನೆಗೊಂಡು ಎಲ್ಸಿಡಿ ಡಿಸ್ಪ್ ಗೆ ರವಾನಿಸಿದಾಗ ಆ ಪರದೆಯ ಮೇಲೆ ಸಿಲಿಂಡರ್ ನಲ್ಲಿರುವ ಅನಿಲದ ಪ್ರಮಾಣವನ್ನುಶೇಕಡವಾರು ರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ ಹಾಗೂಏನಾದರೂ ಸಿಲಿಂಡರ್ ಹಾಗೂಸ್ಟೌನಿಂದ ಅನಿಲ ಸೋರಿಕೆ ಆದರೆ ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆಈ ಉಪಕರಣದಲ್ಲಿ ಅಳವಡಿಸಿರುವ ಗ್ಯಾಸ್ ಸೆನ್ಸರ್ ಆ ಅನಿಲವನ್ನು ಹೀರಿಕೊಂಡು ತಕ್ಷಣವೇ ಬಜಾರ್ ನಲ್ಲಿ ಶಬ್ದವನ್ನು ಉಂಟು ಮಾಡಿ ಎಲ್ಇಡಿ ವಿದ್ಯುತ್ ದೀಪ ಬೆಳಗುತ್ತದೆ ಇದರಿಂದ ಅನಿಲ ಸೋರಿಕೆಯಾಗಿದೆ ಎಂದು ಸುಲಭವಾಗಿ ತಿಳಿಯಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ ಇದರಿಂದ ಆಗುವ ಅವಘಡವನ್ನು ತಪ್ಪಿಸಲು ಸಹಾಯಕವಾಗಿದೆ
+  RAG Score: 0.654
+
+Matched Innovation #1:
+Title: LPG Exhausting Indicator
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/LPG-Exhausting-Indicator/413
+Why duplicate: Both ideas utilize a weight-based mechanism (load cell / cylinder weight decrease) to detect and indicate the remaining quantity of gas in an LPG cylinder.
+Description: An electronic device that informs the user that the LPG in the gas cylinder is going to exhaust. When the weight of the cyclinder decreases beyond a certain fixed weight, the signal gets activated
+
+Matched Innovation #4:
+Title: Gas lighter with gas leak alarm
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/gas-lighter-with-gas-leak-alarm/837
+Why duplicate: Both ideas incorporate a gas sensor to detect leakage and provide an auditory/visual alarm (buzzer/LED / siren) to alert the user.
+Description: Gas leakage, poor handling of cooking gas appliances are known to cause horrific mishaps.Nilesh's idea is of a gas lighter, which can sense and indicate gas leakage before it is lighted, thereby preventing accidents. According to the idea, if there is a gas leakage, the lighter would not switch on and give out a siren, instead. The idea occurred to Nilesh when he got news of a neighbour being badly burnt due to cooking gas leak. "That is when I thought of a lighter, which would not light up if there is a gas leak and thus prevent accidents," says Nilesh, who wants to be a mechanical engineer and create innovative products that are useful to people. His hobbies include playing football. "I belong to a financially weak family but I am focused onstudying well so that I can grow up and serve the country," says Nilesh, who is inspired by the life of Dr APJ Abdul Kalam. However, Nilesh was not a bright student earlier. Recalling an incident that motivated him to study harder, Nilesh says, "Once my friends and I bunked school and went for a movie. Later when my father came to know about this, he was very angry. That day onwards, I decided that I will focus on my studies and stopped wasting time. Today, my parents are very proud of me for having won this award," says Nilesh.
+
+
+─── Match #8 ───
+  Student: SMART SCHOOL BAG FOR HILLS SCHOOL STUDENTS WITH LOW COST
+ கொல்லிமலை மலைவாழ் மாணவர்களின் பிரச்சினைகள் , சவால்கள் மற்றும் அவர்களின் தற்போதைய நிலைமை பற்றி ஆராய்தல் மற்றும் மலைவாழ் மாணவர்களுக்கு மிகக் குறைந்த செலவில் 25 க்கும் மேற்பட்ட பயன்பாடுகள் அடங்கிய 
+ SMART SCHOOL BAG யை உருவாக்குதல்
+  CID: 27837.0 | State: Tamil Nadu | Theme: Quality Education
+  Problem: நாங்கள் ஆய்விற்காக நாமக்கல் மாவட்டம், கொல்லிமலை வட்டம் ,குண்டூர் நாட்டில் உள்ள நத்துக்குழிபட்டி மற்றும் அதனை சுற்றி உள்ள தமிழ்நாடு அரசு, பள்ளி கல்வித்துறையில் உள்ள மலைவாழ் பகுதியில் அமைந்துள்ள பள்ளிகளில் படிக்கும் மாணவர்களிடம் சென்று முதலில் கல்வி மற்றும் அவர்கள் எதிர்கொள்ளும் பிரச்சனைகள் சார்ந்த வினாபட்டியலைக் கொண்டு ஆய்வு மேற்கொண்டோம். அடுத்ததாக , அவர்களின் விடைகளில் இருந்து சில ஆலோசனைகளை பெற்றுக் கொண்டோம்.
+ 
+  ஒவ்வொரு நாளும் அவர்கள் எவ்வகையான பிரச்சனைகளை சந்திக்கிறார்கள் என்பதை அறிந்து கொள்ளும் வகையில் எங்களது ஆய்வு அமைக்கப்பட்டது. மேலும் இந்த ஆய்வின் மூலம் மாணவ, மாணவிகள் ஒவ்வொரு நாளும் தாங்கள் எதிர்கொள்ளும் பிரச்சனைகளை கேட்டறிந்து அதன் மூலம் அவர்களின் பிரச்சனைகளுக்கு தீர்வு காணும் வகையில் எங்களது ஆய்வு மேற்கொள்ளப்பட்டது
+  Solution: இதில் மொத்தமாக 32 + விதத்தில் மாணவர்களுக்கு பயன்படும் வகையில் இந்த ப்ராஜெக்ட் வடிவமைக்கப்பட்டுள்ளது. இதை ஏழை எளிய மாணவர்களும் தங்களுக்கு கிடைக்கும் பொருட்களை வைத்துக் கொண்டு தாங்களே மிகக் குறைந்த செலவில் எளிதில் உருவாக்கி கொள்ளும் வகையில் மிக மிக எளிமையாக வடிவமைக்கப்பட்டுள்ளது. 
+ 
+ • 1.WRITING TABLE 
+ • 2. EXAM PAD 
+ • 3.CHESS BOARD 
+ • 4. LEAF FILE PROJECT WORK PURPOSE 
+ • 5.IMPORTANTLY FILES FOR CERTIFICATE PURSE 
+ • 6. LED LIGHT WITHOUT ELECTRICITY OR LOW LIGHT 
+ • 7. SMALL TABLE FAN 
+ • 8.VEGETABLE CUTTING PURPOSE 
+ • 9.LUNCH TIME DINING TABLE 
+ • 10.FIRST AID BOX ETC..
+ இதில் மொத்தமாக 32+ விதத்தில் மாணவர்களுக்கு பயன்படும் வகையில் இந்த ப்ராஜெக்ட் வடிவமைக்கப்பட்டுள்ளது.
+ இதை ஏழை எளிய மாணவர்களும் தங்களுக்கு கிடைக்கும் பொருட்களை வைத்துக் கொண்டு தாங்களே மிகக் குறைந்த செலவில் எளிதில் உருவாக்கி கொள்ளும் வகையில் மிக மிக எளிமையாக வடிவமைக்கப்பட்டுள்ளது. 
+ எதிர்காலத்தில் இவ்வடிவமைப்பில் பல்வேறு நவீன தொழில்நுட்பத்தை புகுத்தி , மெருகேற்றி அரசுப் பள்ளி மாணவர்களுக்கு வழங்கலாம்.
+  RAG Score: 0.5726
+
+Matched Innovation #1:
+Title: Travel bags with folding seats
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Travel-bags-with-folding-seats/396
+Why duplicate: The student's "SMART SCHOOL BAG" includes features like a "WRITING TABLE" and "LUNCH TIME DINING TABLE," which utilize a similar underlying mechanism of integrating a foldable/deployable rigid surface into a bag, directly matching the concept of a "Travel bag with folding seats."
+Description: State award in 7th National Biennial Competition and IGNITE 2009 award What’s the Big Idea? It’s a suitcase or a strolley with an attached, foldable seat. So, if you are at the railway station or the bus stop, you can just pull out the seat to wait comfortably. Interestingly, this idea was inspired by super star Shah Rukh Khan. On the way to her grandmother’s home, Nisha saw a huge roadside advertisement for travelling bags that showed Shah Rukh Khan sitting on the floor beside them.  She is a die-hard fan of Shah Rukh’s and thought that he should at least have had a chair to sit on. “Of course, I knew that he chose to sit on the floor.  But I also realized that standing while at a bus stop or railway station was a common problem.  A pull-out seat attached to a strolley would be very handy while people were waiting,” Nisha shares.  With help of her parents, Nisha created a basic prototype of her idea. Support from Family “My parents are my biggest support system as they motivate me to keep on trying no matter what happens.  They advise, suggest, question and console – dependent on what I’m feeling at the time,” she says. However, with a younger brother and sister, things do get a bit unruly.  She admits, “My younger brother is in 4th and he’s fine, but my sister, who is in 10th, does get a bit too much to handle at times. We seem to fight about everything.  But we also make up quickly.” Interests She is a budding writer, equally interested in poetry and prose.  Her writing skills won her an essay competition and she got a scholarship to visit China on an educational tour. She has also worked as a student on Times of India editorial team for a week where she collected ideas from students for publication and also got to write her own pieces. She is also a good artist and likes to sketch portraits whenever she gets the time. Solitude I never came to know When I started loving solitude, the pleasure of being in dark wood No matter that the birds chirp I was busy in a curb Tried to stop my steps, But it was a memory lapse Kept on going inside the cave Where there was no life, no wave Darkness inside appealed me Curiosity of mine wanted to see There was no looking back Maybe I was a wack, But when I looked I found a long way that I covered No way to go back I was stuck in a sack But now I have started loving it all, For I have a world of my own to call Hopes and Dreams She has opted for B.Tech after school to get technical knowledge that will help in implementing new ideas.  After B.Tech, she wants to join NIF because “I like to explore new things and do something different, and what better way than to join an organisation that works on innovation,” she explains. Note:  Nisha won IGNITE in 2009 when she was in class 10.  She made a basic prototype of her idea.  NIF later engaged multiple design firms for creating an aesthetic and marketable product.  After making six prototypes, the final version is now ready.  NIF filed a patent application (256/DEL/2010) along with an application for design registration (226179), both in her name. In March 2013, Nisha received the State award in the 7th Biennial Awards for Grassroots Innovation and Outstanding Traditional Knowledge organised by NIF.  The President, Shri Pranab Mukherjee, gave away the awards at a function held in Rashtrapati Bhavan.
+
+
+─── Match #9 ───
+  Student: Smart Tractor Trolley for Safety & Easy Loading
+  CID: IF_8 | State: Telangana | Theme: Agriculture and Rural Development
+  Problem: Farmers and tractor drivers face many problems while using tractor trolleys:
+1. Smoke from the exhaust blows directly into the driver’s face, causing discomfort and health issues.
+2. While loading grass or grains, people use wooden sticks to support the stack, but these are unstable and can cause the load to fall.
+3. The rearview mirrors get blocked by the high load, making it hard for the driver to see behind.
+4. Climbing onto the tractor is difficult because there is only one small step.
+  Solution: A Smart Tractor Trolley is designed to improve safety, comfort, and load management with these features:
+1. Redirecting the exhaust pipe upwards or to the side to keep smoke away from the driver’s face.
+2. Foldable extension doors on the trolley that can be opened when loading tall stacks of grass or grains, providing better support and preventing falls.
+3. Stretchable belts to secure the load and keep it stable while driving.
+4. A distance sensor to detect obstacles and warn the driver if something is behind the tractor.
+5. Foldable steps to make it easier to climb onto the tractor.
+  RAG Score: 0.5902
+
+Matched Innovation #1:
+Title: Rickshaw with foldable steps
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/rickshaw-with-foldable-steps/572
+Why duplicate: Both the student's idea and this innovation propose the identical mechanism of 'foldable steps' to facilitate easier climbing onto a vehicle.
+Description: Old people and women face a lot of problem boarding pedal rickshaw due to its height. Mansi suggests having small folding steps in the rickshaw, which will help people climb easily.
+
+
+─── Match #10 ───
+  Student: Automatic Grain rain cover
+  CID: 61331.0 | State: Telangana | Theme: Economic Empowerment
+  Problem: రైతులు వరి ధాన్యాన్ని అమ్మడానికి మార్కెట్ యార్డ్ కి తీసుకు వెళ్లినప్పుడు ధాన్యంలో తేమ ఉంది రెండు మూడు రోజులు ఎండలో ఆరబెట్టమని చెప్తారు. అలా ఎండబెట్టిన సందర్భంలో అకస్మాత్తుగా వర్షం వచ్చినట్లయితే వరి ధాన్యం తడిసిపోయి ముక్కిపోతుంది. ఈ ధాన్యాన్ని కొనడానికి ఎవరు కూడా ఇష్టపడరు. ఒకవేళ కొన్న తక్కువ ధరకు కొంటారు
+  Solution: రైతులు వరి ధాన్యాన్ని అమ్మడానికి మార్కెట్ యార్డ్ కి తీసుకు వెళ్లినప్పుడు ధాన్యంలో తేమ ఉంది రెండు మూడు రోజులు ఎండలో ఆరబెట్టమని చెప్తారు. అలా ఎండబెట్టిన సందర్భంలో అకస్మాత్తుగా వర్షం వచ్చినట్లయితే వరి ధాన్యం తడిసిపోయి ముక్కిపోతుంది. ఈ ధాన్యాన్ని కొనడానికి ఎవరు కూడా ఇష్టపడరు. ఒకవేళ కొన్న తక్కువ ధరకు కొంటారు.ఈ సమస్యను గమనించిన నేను దీనికి పరిష్కారంగా ధాన్యం ఎండ బోసిన సందర్భంలో వర్షం వచ్చినప్పుడు ఆటోమేటిక్ గా టార్పాలిన్ కవర్ కప్పేటట్టుగా నేను ఇలా ఒక మోడల్ ని తయారు చేశాను. మార్కెట్ యార్లలో దీన్ని బిగించడం వలన అకస్మాత్తుగా వర్షం వచ్చిన సందర్భములో ధాన్యాన్ని కాపాడుకోవచ్చు.అలాగే దీనికి అదనముగా ఒక గిలక ను ఉంచడం జరిగింది.ఇది నిరంతరం శబ్దముతో తిరగడం వలన పక్షులు నుండి ధాన్యాన్ని రక్షించు కోవచ్చు.
+  RAG Score: 0.591
+
+Matched Innovation #1:
+Title: Automatic system to draw back clothes hung for drying during rain
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Automatic-system-to-draw-back-clothes-hung-for-drying-during-rain/402
+Why duplicate: Both innovations propose an automatic system that detects rain and triggers a mechanism (motorized pulling in of clothes / motorized deployment of a tarpaulin cover) to protect exposed items from getting wet.
+Description: IGNITE 2009 award What’s the Big Idea? An automated cloth-line that pulls clothes inside when it rains. How does it Work? The clothesline has a motorized system that works on sensors.  The motor has wires that are immersed in salt.  When it rains, the salt absorbs moisture to conduct electricity.  This triggers the motor.  It then pulls the rope inside on which clothes are hung, saving women an additional chore. Piyush came up with this idea when he saw his mother taking clothes off and putting them back on the clothesline many times in a day, especially in the rainy season. On Winning IGNITE Getting the IGNITE award from Dr Kalam was a big achievement for Piyush. “I remember that the result came out on ‘Dhanteras’.  My father was so happy that he couldn’t stop crying.  Reporters took my interview.  My friends and relatives came to our house to congratulate me. I felt like a celebrity.  But the best part was that all the teachers in my school were very happy, and they would come to my classroom to ask about the idea.  So, we had no studies for almost two-three days,” Piyush shares with a grin. Support from Family Piyush is a younger brother to four sisters, three of whom are married.   He lost his mother to cancer a couple of years back.  His parents often travelled to different cities for treatment.  His sisters were a big support to him during that difficult time. He explains, “We have a bicycle shop. Whenever my father was not there, I had to open the shop and manage it.  I could take care of the shop by myself since I was 12 but my sisters helped me a lot.” After class 12, he did not want to leave his father alone.  It was only on his sisters’ insistence that he went to Delhi for further studies. Just for Fun Since class 6 th , Piyush had to miss school frequently to take care of the shop.  He looked forward to days when he went to school.  “Sitting in the shop and dealing with customers was boring, so going to school was fun,” he says. He had many friends there who helped him with notes and his Principal was also very supportive.  However, he was a mischievous child who was forever getting into a scrape.  “I was often threatened that my father will be called to school.  But he was usually not around, so I wouldn’t get too worried about that,” he shares laughingly. However, he mend his ways and went on to become the Head boy of his school. He is also a good photographer.  In 2010, he won a photography competition for school children organized by NCERT.  “My father gifted me a camera in 2007.  Back then, I only took photographs of family functions.  But slowly, I got hooked on to photography and started taking outdoor shots of nature,” he says.  In fact, his winning photograph for the competition was also that of a peacock. Awards & Accolades Apart from winning IGNITE, Piyush has got a huge number of awards.  He holds the Golden Book of World Record for his idea of an automated cloth-line.  He was also an India Book Of Records holder in 2012, again for the same idea.  He was also a Gold Medalist in the National Cyber Olympiad in 2008. Note:  Piyush won IGNITE 2009 when he was in class 11.  NIF made a basic prototype based on his idea and also filed an application(157/DEL/2012) for a patent in his name.  Later, he also participated in the Innovations’ Exhibition at President House in 2010.  Piyush is currently doing graduation in commerce from Delhi University.
+
+
+─── Match #11 ───
+  Student: வெற்றிட சுத்திகரிப்பு(வீட்டிலுள்ள தூசியை அகற்றுதல்)
+  CID: 61622.0 | State: Tamil Nadu | Theme: Health and Well-being
+  Problem: மனிதனுக்கு ஆஸ்துமா போன்ற பிரச்சினைகளை எளிமையான முறையில் வீட்டிலுள்ள தூசியை உட்கவரும் கருவியை பயன்படுத்தி குறைக்கலாம்
+  Solution: தண்ணீர் பாட்டில்(Empty), தண்ணீர் குழாய் (20cm), 15கிம் துண்டு பைப் எடுத்துக்கொள்ள வேண்டும். தண்ணீர் பாட்டிலை இரண்டாக கட் செய்து, அதில்மோட்டர் பதித்த துண்டு பைப்பை உள்ளே வைத்து அத்துடன் அதற்கு தகுந்தாற்போல் காற்றடியை பொருத்த வேண்டும். பின்னர் தண்ணீர் பாட்டிலின் அடிப்பகுதியில் சிறிய சிறிய துளைகள் இடப்படவேண்டும். மூடியில் துளையிட்டு 20cmஅளவுள்ள பைப்பைசொருகவேண்டும். பின்னர் வெட்டப்பட்ட இரண்டுதண்ணீர் பாட்டிலையும் ஒட்ட வேண்டும். மின்கலன்(Battery)உதவியுடன் சாவியை பொருத்தவேண்டும். மேலும் அட்டையில் செய்யப்பட்டகைப்பிடியை பொருத்தியவுடன் சாவியை திறந்தால் உடனே தூசி உள்ள இடத்தில் வைத்தால் தண்ணீர் பாட்டிலானது உள்ளே தூசியை இழுத்துக்கொள்ளும். இதன் மூலம் தூசியினால் ஏற்படும் ( மனிதனுக்கு) ஆஸ்துமா போன்ற பிரச்சனைகளை சரிசெய்யலாம்.
+  RAG Score: 0.644
+
+Matched Innovation #1:
+Title: Mini vacuum cleaner in shoe
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/Mini-vacuum-cleaner-in-shoe/427
+Why duplicate: Both the student's submission and Innovation #1 describe a miniature vacuum cleaner that uses a suction device (motor with an air blower/fan for the student, unspecified suction device for Innovation #1) to suck in and collect dust for cleaning purposes.
+Description: What's the Big Idea? Usually, mothers nag their children to keep the house clean. But young Chris's idea will bring a smile to any mother's face. He proposes a shoe that cleans as you walk. The shoe has a suction device to suck in dust and deposit it in a small bag inside the shoe. So to have a clean house, simply walk around wearing these shoes. Chris received the IGNITE award when he was in class 1, making him the youngest winner. Inspiration What's truly impressive about this idea is that Chris has combined two concepts. The inspiration was of course his mother. "Our vacuum cleaner is bulky and I thought it would be nice if she did not have to carry it around while cleaning," he shared Around this time, he also noticed that some shoes for small children made squeaky sounds while walking. "I asked his father why the shoes made that squeaking sound and he told him that it was because air passes through a small squeaker placed in the sole. I thought if this air can enter, then why dust can not enter the shoe?" he explained. This is how he got the idea of shoes that clean. He refined the idea by adding small bags inside the shoes for depositing dust that is sucked in. Chris feels this device can also be fitted in cycles. This way, children can help keep their surroundings clean while enjoying a bicycle ride. Support from Family His parents are very proud of their son's achievement. His mother says, "We were quite happy that our son's idea got so much recognition and he met Dr Kalam. He was also felicitated in his school for winning this award." She says that Chris is a thoughtful child who is more inclined to think rather than playing pranks. Both his parents spend time with him doing creative things or reading, apart from routine studies Although his parents encourage and motivate him, his biggest inspiration is his grandmother who guides him in reading the newspaper and story books. Talking about his dreams, he says, "Earlier, I wanted to go to space. But now, I want to join the Indian army because I feel that they are very brave and I also want to be like them." Chris also wants to work on developing a robot that can help disabled people walk easily. They're big dreams from a little kid, but going by his past record, there's no reason why they can't come true Note: To translate his idea into reality, NIF engaged local fabricators to create a proof-of-concept and also filed a patent application (3286/CHE/2010) in his name. NIF also explored the possibility of developing a prototype with Sristi School of Design. However, after initial discussions, it was felt the vacuum created by the pressure of the foot is insufficient for suction of dust. Instead, it would be more viable to replicate the same idea in a bigger object with a greater capacity to create pressure, such as a toy car.
+
+
+─── Match #12 ───
+  Student: வருங்கால உதவி பேருந்து இதுவே என் யோசனையின் தலைப்பு இது கண்டிப்பாக உனக்கு மிக உதவிய
+  CID: 85104.0 | State: Tamil Nadu | Theme: Others
+  Problem: இக்காலத்தில் பேருந்தில் ஊனமுற்றோர்வதும் கண்டறியாடு அவர்களும் வீழ்ச்சட உபயோகிப்பவர்களும் பேருந்தில் இடம் மிகவும் சிரமப்படுகின்றன இதனால் மிகவும் ஆபத்தான விளைவுகள் ஏற்படுகின்றன இதை தடுப்பதற்கு பேருந்தில் ஒரு சிறிய மற்றும் ஏற்படுத்தப்பட்டுள்ளது இதனால் இதுவே என் கண்டுபிடிப்பின் நோக்கம் ஆகும்
+  Solution: கண் தெரியாதவர்கள் அவர்கள் இருக்கையில் அமர அவர்கள் வைத்துள்ள தடியை பேருந்து நடுவில் உள்ள கோட்டில் வைத்தால் சத்தம் வரும் அடியில் வைத்து இருக்கை வடை யாருடையும் இல்லாமல் செல்லலாம் மற்றும் பேருந்து நிண்றவுடன் பேருந்து ஓட்டுபவர் ஒரு போடத்தானை அழுத்தினால் போடும் படிகட்டு கீழே வரும் அதில் படிகட்டு படிகட்டடு ஏற முடியாதவர்கள் கண் தெரியாதவர்கள்போது வயதானவர்கள் உடல் அவர்கள் ஏட உதவியா இருக்கும் இருந்து ஓட்டுநர் பேருந்தை ஓட்டு தொடங்கியதும் டோர் தானாக மூடிக்கொள்ளும் இதனால் யாரும் ஃபுட் போட்டு அடிக்க முடியாது பேருந்து சுவடியில் இடிக்கச் சென்றாள் தானாக இரண்டு அடி தூரத்தில் பேருந்து தானாக நின்று விடும் இன்று ஆக்சிடென்ட் ஆகாமல் தடுப்பதற்கு முன்பகுதியில் காற்று நிறைந்த பையை வைத்து இருக்கிறோம் எனவே பேருந்து இடிக்கச் செய்றால் தானாகவே பேருந்து நின்றுவிடும் பேருந்தில் உள்ளவர்களுக்கு எதுவும் ஆவது
+  RAG Score: 0.6146
+
+Matched Innovation #1:
+Title: Drawbridge door for trains
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/858
+Why duplicate: Both ideas propose a deployable step or ramp mechanism to assist elderly, disabled, and visually impaired passengers in boarding the vehicle.
+Description: Considering how the elderly, children and the disabled find it uncomfortable to board the train with their luggage, students Ram and Nimisha have suggested the idea of a drawbridge door for trains. Conventionally, the railway station platforms are much lower in height than the train bogie’s stairs. The students have suggested that the drawbridge door, when opened onto the railway platforms, act like a ramp, thus making it easy for passengers to walk aboard the train with their luggage. Ram Akash, who is from Kanyakumari, travels a lot by train, including the metro and local trains. During these journeys, he not only saw the difficulty that people faced while boarding the train but also observed thatsome passengers used to sit or stand on the steps of the moving train, which is quite dangerous.“This made me think of a drawbridge door that opened only at stations, thus making it safer,” says Ram, wholikes to stay updated about the latest gadgets, watch movies and wrestling on television and play video games.“I am very motivated and would like to continue striving and achieving in my life,” says the young innovator.
+
+
+─── Match #13 ───
+  Student: கண் தெரியாதவருக்கு நாங்கள் ஒரு புத்தகத்தை செய்ய போகிறோம் அது மட்டுமில்லாமல் தெரியாதவர்களுக்கு உதவி செய்ய போகிறோம் அந்த புத்தகத்தில் முழுவதும் உச்சிகளை வைத்து பார்வையற்றவர்களுக்கு மிகவும் உபயோகப்படுகின்றன படிப்பதற்கு உதவியாகவும் இருக்கும் ஏடிஎம் மெஷின் பயன்படுத்துவதற்கும் செயல்படுகிறோம்
+  CID: 109595.0 | State: Tamil Nadu | Theme: Others
+  Problem: கண் தெரியாத மனிதர்களுக்கு ஏடிஎம் மிஷினை பயன்படுத்துவது எப்படி என்று யோசனை மாணவராகிய நாங்கள் யோசித்து அதன் படி சில குறிப்புகளை உணர வைத்திருக்கிறது என்னவென்றால் ஏடிஎம் மிஷினில் கண்ணு தெரியாதவர்களுக்கு அந்த நம்பர்ஸ் எண்களை குறித்துக் கொள்ள ஏதுவாக பயிற்சி புத்தகங்கள் எழுத்துக்கள் வைக்கப்பட்டுள்ளது அதனை தொட்டு பார்த்து நம்பரை ஏடிஎம் மிஷினில் பயன்படுத்திக் கொள்ளலாம்
+  Solution: கண் பார்வையற்றவர்களுக்கு இந்த திட்டம் இந்த தீர்வு சரியானதாக இருக்கும் அதே நேரம் உடல் ஊனமுற்றோர்களுக்கும் தீர்வு அளிக்கும்
+  RAG Score: 0.637
+
+Matched Innovation #1:
+Title: Tactile cum Braille signage to help visually challenged in public buildings
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/tactile-cum-braille-signage-to-help-visually-challenged-in-public-buildings/1030
+Why duplicate: Both ideas propose using tactile/Braille characters to convey information for visually challenged individuals, the student's idea specifically for ATM numbers in a training guide and the candidate innovation for general public building signage.
+Description: Supriya, a visually challenged girl herself, has suggested using tactile and braille signage for the visually challenged in the hospitals. Facing the problems herself she got the idea.
+
+
+─── Match #14 ───
+  Student: Medical band
+  CID: 8980.0 | State: Kerala | Theme: Smart and Resilient Communities
+  Problem: ഈ മെഡിക്കൽ ബാൻഡ് ഉപയോഗിച്ച് ഇത് ധരിച്ചിരിക്കുന്ന ആൾ ഇപ്പോൾ എവിടെയാണ് എന്നുള്ള ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു മറവി രോഗമുള്ള ആൾക്കാർ വീട്ടിൽ നിന്ന് പുറത്തേക്ക് പോകുമ്പോൾ വീട്ടുകാർക്ക് ഈ ബാൻഡ് മുഖേന അവരുടെ കറക്റ്റ് ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതു ഫോണിൽ കാണാവുന്നതാണ് അതിനുവേണ്ടി ഇതിൽ ജിപിഎസ് ട്രാക്കറും സിം കാർഡും വരുന്നുണ്ട് സിം കാർഡ് കൊടുത്തിരിക്കുന്നത് എത്ര ദൂരത്ത് പോയാലും എളുപ്പം ട്രാക്ക് ചെയ്യാൻ വേണ്ടിയിട്ടും കൂടിയാണ് ഇത് സ്കൂളിൽ പോകുന്ന കുട്ടികൾക്കും ഉപയോഗിക്കാൻ സാധിക്കുന്നതാണ് സ്കൂളിൽ പോകുന്ന കുട്ടികൾ ഇപ്പോൾ എവിടെ എത്തി എന്ന് മനസ്സിലാക്കാം കൂടാതെ രോഗിക്ക് മരുന്ന് കഴിക്കാൻ സമയമായാൽ ഒരു അലാറം പോലെ ഇത് ഓർമ്മിപ്പിക്കുന്നു അതിനുവേണ്ടി ബ്ലൂടൂത്ത് വഴി ഫോണിൽ കണക്ട് ചെയ്യുക ഇതിന്റെ വെബ്സൈറ്റിൽ കയറി മരുന്നു കഴിക്കേണ്ട സമയം അതിൽ സെറ്റ് ചെയ്യാവുന്നതാണ് രോഗിക്ക് പെട്ടെന്ന് അസുഖം കൂടുകയോ അല്ലെങ്കിൽ വേറെ എന്തെങ്കിലും അടിയന്തര അവസ്ഥ ഉണ്ടാവുകയാണെങ്കിൽ ഇതിൽ ഉപയോഗിച്ചിരിക്കുന്ന സിം കാർഡ് മുഖേന ഇത് ഡോക്ടറെയും വീട്ടുകാരെയും അറിയിക്കുന്നു കൂടാതെ വേറെ കുറെ ഉപയോഗങ്ങളുണ്ട്.
+  Solution: മറവിരോഗം ഉള്ള ആളുകളെ വീട്ടുകാർ പുറത്തേക്ക് വിടാൻ ഭയക്കുന്നു അതിന്റെ കാരണം അന്വേഷിച്ചപ്പോഴാണ് അവരുടെ ഈ രോഗം കാരണ വീട്ടുകാർ ഭയക്കുന്നത് എന്ന് മനസ്സിലാക്കാൻ സാധിച്ചത് അതിനുവേണ്ടി ഒരു പ്രതിവിധി എന്ന രീതിയിൽ ആണ് ഈ മെഡിക്കൽ ബാൻഡ് ഞങ്ങൾ കൊണ്ടുവന്നത് ഇത് ഉപയോഗിച്ച് രോഗികൾ പുറത്തേക്ക് പോകുമ്പോൾ അവർ ഇപ്പോൾ എവിടെയാണെന്ന് ട്രാക്ക് ചെയ്യാൻ വേണ്ടി ജിപിഎസ് ട്രാക്കറും സിം കാർഡും ഉപയോഗിച്ച് നമുക്ക് ഇവരുടെ ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതിൽ സിം കാർഡ് കൊടുത്തിരിക്കുന്നതിന്റെ ഒരു ഉപയോഗം എത്ര ദൂരം പോയാലും അവരുടെ ലൊക്കേഷൻ ട്രാക്ക് ചെയ്യാൻ പറ്റും എന്നതാണ് കൂടാതെ മരുന്ന് കഴിക്കാൻ മറക്കുമ്പോൾ ഒരു അലാറം പോലെ രോഗിയെ ഓർമ്മിപ്പിക്കുന്നു കൂടാതെ രോഗിയുടെ അസുഖം കൂടുകയോ മറ്റു ചെയ്താണ് ഡോക്ടറെയും വീട്ടുകാരെയും നോട്ടിഫിക്കേഷൻ മുഖേന രോഗി വീട്ടിലേക്കുള്ള വഴി മറന്നാൽ ആ ബാങ്കിൽ അമർത്തിക്കഴിഞ്ഞാൽ വീട്ടുകാരുടെ ഫോണിലേക്ക് നോട്ടിഫിക്കേഷൻ നൽകുന്നു സിം കാർഡ് മുഖേനയാണ് ഇതെല്ലാം ചെയ്യുന്നത് കൂടാതെ സെൻസറും ബ്ലൂടൂത്ത് വഴി ഫോണിലേക്ക് കണക്ട് ചെയ്തു മരുന്നു കഴിക്കേണ്ട സമയം രേഖപ്പെടുത്താവുന്നതാണ്.
+  RAG Score: 0.6226
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: The student's "Medical band" directly duplicates the mechanism of a smart wrist band for the elderly by integrating GPS tracking for location, an alarm-like medicine reminder, and an SOS button for emergency alerts to family and doctors.
+Description: Raghul has developed a smart wrist band for the elderly where has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS based Alzheimer patient tracking system and some other functionalities helpful for the elderly. He likes to read books and draw cartoons. He keeps a note of all the innovative ideas in a note book along with their sketches. Raghul aims to become an innovator and commercialise innovative products that make the lives of people more comfortable.
+
+Matched Innovation #3:
+Title: Guiding system for Alzheimer patient if they get lost
+Duplication Score: 88%
+URL: https://nif.org.in/innovation/guiding-system-for-alzheimer-patient-if-they-get-lost/979
+Why duplicate: The student's "Medical band" directly duplicates the mechanism of a wearable device equipped with a GPS and an SOS button to track and alert family when an Alzheimer's patient gets lost or faces an emergency.
+Description: Reshma's idea is about a guidance system for Alzheimer patient using which they can find their way home or alert his/her family or take assistance from any passer-by, if they lose their way. This would be a wearable device equipped with a GPS and a SOS button. She enjoys drawing landscapes and desires to become a veterinarian. Young Reshma considers Indira Gandhi as her idol and wants to become a strong independent woman like her.
+
+
+─── Match #15 ───
+  Student: SLOPING STAIR ON GATE OF TRAIN COACH
+  CID: 8093.0 | State: Madhya Pradesh | Theme: Others
+  Problem: ट्रेन में चढ़ते उतरते समय कई बार दुर्घटनाएं हो जाती हैं तथा खासकर बुजुर्ग दिव्यांग व बच्चों को बहुत परेशानी होती है पता रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए और बुजुर्ग दिव्यांग व बच्चों को उतारने में आसानी हो एवं होने वाली दुर्घटनाओं से बचा जा सके साथ ही भारी सामान को उतारने में भी आसानी होगी
+  Solution: रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए
+  RAG Score: 0.6708
+
+Matched Innovation #1:
+Title: Drawbridge door for trains
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/857
+Why duplicate: Both ideas propose a mechanism where a part of the train door (a drawbridge door or a slope) deploys or emerges to act as a ramp, bridging the gap between the train and the platform to facilitate easier boarding and deboarding for passengers.
+Description: Considering how the elderly, children and the disabled find it uncomfortable to board the train with their luggage, students Ram and Nimisha have suggested the idea of a drawbridge door for trains. Conventionally, the railway station platforms are much lower in height than the train bogie’s stairs. The students have suggested that the drawbridge door, when opened onto the railway platforms, act like a ramp, thus making it easy for passengers to walk aboard the train with their luggage. Last year, Nimisha was travelling by train with her grandmother, who had a lot of difficulty boarding the train due to her old age. This situation inspired Nimisha to think of a drawbridge door that would open like a ramp on stations and make travel by train easier for the elderly. “My grandmother is no more but she would have been so happy and proud of my innovation and my achievement,” says Nimisha, whose brother inspires her the most. Her father is the personal secretary of a Member of Parliament while her other is a homemaker. Nimisha aspires to become a civil servant when she grows up. “Becoming a civil servant would serve as an ideal platform for me to serve the nation,” she says. Chemistry is her favourite subject and in her free time, she likes to dance, read and listen to music. Her approach to life is based on Albert Einstein’s quote: Imagination is more important than knowledge.
+
+Matched Innovation #2:
+Title: Drawbridge door for trains
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/858
+Why duplicate: Both ideas propose a mechanism where a part of the train door (a drawbridge door or a slope) deploys or emerges to act as a ramp, bridging the gap between the train and the platform to facilitate easier boarding and deboarding for passengers.
+Description: Considering how the elderly, children and the disabled find it uncomfortable to board the train with their luggage, students Ram and Nimisha have suggested the idea of a drawbridge door for trains. Conventionally, the railway station platforms are much lower in height than the train bogie’s stairs. The students have suggested that the drawbridge door, when opened onto the railway platforms, act like a ramp, thus making it easy for passengers to walk aboard the train with their luggage. Ram Akash, who is from Kanyakumari, travels a lot by train, including the metro and local trains. During these journeys, he not only saw the difficulty that people faced while boarding the train but also observed thatsome passengers used to sit or stand on the steps of the moving train, which is quite dangerous.“This made me think of a drawbridge door that opened only at stations, thus making it safer,” says Ram, wholikes to stay updated about the latest gadgets, watch movies and wrestling on television and play video games.“I am very motivated and would like to continue striving and achieving in my life,” says the young innovator.
+
+
+─── Match #16 ───
+  Student: Fall allert device for old age people
+  CID: 4948.0 | State: Tamil Nadu | Theme: Others
+  Problem: எங்கள் ஊரில் ஒரு முதியவர் தனியாக ஒரு வீட்டில் தங்கி இருக்கிறார் அவரின் உறவினர்கள் அனைவரும் வேறு ஊரில் உள்ளனர் அவதை பராமரிக்க ஒரு வேலையால் வந்து செல்வா முதியவர் தனியாக வீட்டில் நாள் முழுதும் இருப்பார் ஒருமுறை முதியவர் கழிவறையில் கால் வழுதி விழுந்து விட்டார் மறுநாள் வேலையால் வந்து பார்க்கும்போது அவர் இறந்துவிட்டார் இது எனக்கு மிக வேதனையாக இருந்தது அவர் விழுந்ததை தெரியப்படுத்த ஏதாவது ஒரு கருவி இருந்திருந்தால் அவரை காப்பாற்றி இருக்கலாம் என தோன்றியது எனவே தான் இப்படி எது எச்சரிக்கை மணி அடிக்கும் கருவியை கண்டுபிடிக்க வேண்டும் என்ற எண்ணம் எனக்கு தோன்றியது இது தனியாக பிரயாணம் செய்யும் மக்களுக்கும் மிகவும் உதவியாக இருக்கும் கைகடிகாரத்தில் பொருத்தம் சென்ஸார் ஆனதால் இதற்கு அதிக விலை இருக்காது சாதாரண மக்களும் வாங்க முடியும்
+  Solution: தனியாக வாழும் முதியவர்கள் மற்றும் பெண்களுக்கு இது பயன்படுகிறது எச்சரிக்கை மணியின் ஒளி கேட்டு அக்கம் பக்கத்தில் உள்ளவர்கள் அவர்களை காப்பாற்றி மருத்துவமனைக்கு கொண்டு செல்ல உதவியாக இருக்கும்
+  RAG Score: 0.6516
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: The student's solution describes a fall alert device with a sensor fitted in a wristwatch that triggers an alarm, which directly matches the "fall alert" functionality integrated into a "smart wrist band for the elderly."
+Description: Raghul has developed a smart wrist band for the elderly where has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS based Alzheimer patient tracking system and some other functionalities helpful for the elderly. He likes to read books and draw cartoons. He keeps a note of all the innovative ideas in a note book along with their sketches. Raghul aims to become an innovator and commercialise innovative products that make the lives of people more comfortable.
+
+Matched Innovation #3:
+Title: Device to indicate sudden fall or onset of convulsions(seizures)
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Device_to_indicate_sudden_fall-or-onset_of_convulsions/645
+Why duplicate: The student's solution describes a fall alert device using a sensor fitted in a wristwatch, which directly matches the concept of a "wearable device that alerts if user falls suddenly" for old people.
+Description: What’s the idea: A wearable device that alerts if user falls suddenly; useful for old people, and those suffering from fits, convulsions, seizures etc. This will help keep an electronic eye (if integrated with mobile) on your loved ones and find out if they are okay or not. The idea to have such a device came to Soumya Ranjan’s mind seeing one of his friends getting an epileptic attack and falling down and realizing that there may be times when no one is around, such a device would be quite useful. He likes to play cricket and wants to become a mechanical engineer.
+
+
+─── Match #17 ───
+  Student: Vaccum cleaner
+  CID: 7324.0 | State: Tamil Nadu | Theme: Others
+  Problem: குப்பைகளை கைகளால் எடுக்காமல் vaccum கிளீனர் மூலம் எடுப்பது
+  Solution: தூசிகளை கைகளால் எடுக்காமல் இயந்திரத்தின் மூலம் எடுத்தல்
+  RAG Score: 0.6414
+
+Matched Innovation #1:
+Title: Mini vacuum cleaner in shoe
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/Mini-vacuum-cleaner-in-shoe/427
+Why duplicate: The student's idea is explicitly titled "Vaccum cleaner" and describes using a machine for dust removal, which directly matches the core mechanism (suction device to suck in dust) and purpose of the "Mini vacuum cleaner in shoe."
+Description: What's the Big Idea? Usually, mothers nag their children to keep the house clean. But young Chris's idea will bring a smile to any mother's face. He proposes a shoe that cleans as you walk. The shoe has a suction device to suck in dust and deposit it in a small bag inside the shoe. So to have a clean house, simply walk around wearing these shoes. Chris received the IGNITE award when he was in class 1, making him the youngest winner. Inspiration What's truly impressive about this idea is that Chris has combined two concepts. The inspiration was of course his mother. "Our vacuum cleaner is bulky and I thought it would be nice if she did not have to carry it around while cleaning," he shared Around this time, he also noticed that some shoes for small children made squeaky sounds while walking. "I asked my father why the shoes made that squeaking sound and he told me that it was because air passes through a small squeaker placed in the sole. I thought if this air can enter, then why dust can not enter the shoe?" he explained. This is how he got the idea of shoes that clean. He refined the idea by adding small bags inside the shoes for depositing dust that is sucked in. Chris feels this device can also be fitted in cycles. This way, children can help keep their surroundings clean while enjoying a bicycle ride. Support from Family His parents are very proud of their son's achievement. His mother says, "We were quite happy that our son's idea got so much recognition and he met Dr Kalam. He was also felicitated in his school for winning this award." She says that Chris is a thoughtful child who is more inclined to think rather than playing pranks. Both his parents spend time with him doing creative things or reading, apart from routine studies Although his parents encourage and motivate him, his biggest inspiration is his grandmother who guides him in reading the newspaper and story books. Talking about his dreams, he says, "Earlier, I wanted to go to space. But now, I want to join the Indian army because I feel that they are very brave and I also want to be like them." Chris also wants to work on developing a robot that can help disabled people walk easily. They're big dreams from a little kid, but going by his past record, there's no reason why they can't come true Note: To translate his idea into reality, NIF engaged local fabricators to create a proof-of-concept and also filed a patent application (3286/CHE/2010) in his name. NIF also explored the possibility of developing a prototype with Sristi School of Design. However, after initial discussions, it was felt the vacuum created by the pressure of the foot is insufficient for suction of dust. Instead, it would be more viable to replicate the same idea in a bigger object with a greater capacity to create pressure, such as a toy car.
+
+
+─── Match #18 ───
+  Student: THE LOAD BEARING TOOL FOR THE HILL PEOPLE
+ (INCLUDE 10 USEFUL BENEFITS)
+ கொல்லிமலை மலைவாழ் விவசாய மக்களின் சுமை தூக்கும் கருவி
+ (பத்து விதமான பயன்களை கொண்டது)
+  CID: 27723.0 | State: Tamil Nadu | Theme: Agriculture and Rural Development
+  Problem: இந்தியப் பொருளாதாரத்தின் முதுகெலும்பு விவசாயிகள். இந்திய மக்கள்தொகையில் பாதிக்கும் மேற்பட்டோர் விவசாயத்தை வருமான ஆதாரமாக நம்பியுள்ளனர். விவசாயிகள் உணவு, தீவனம் மற்றும் பிற மூலப்பொருட்களை தொழில்களுக்கான மூலப்பொருளாக வழங்குவதன் மூலம் நாட்டைப் பாதுகாப்பானதாக்குவது மட்டுமல்லாமல், பெரும்பான்மையான இந்திய மக்களின் வாழ்வாதாரமாகவும் செயல்படுகிறார்கள். துரதிர்ஷ்டவசமாக, விவசாயிகள் முழு மக்களுக்கும் உணவளித்தாலும், அவர்கள் சில நேரங்களில் இரவு உணவை சாப்பிடாமல் தூங்குகிறார்கள். விவசாயிகள் தேசத்தின் ஆன்மா. இந்தியாவில் வேலை செய்பவர்களில் கிட்டத்தட்ட மூன்றில் இரண்டு பங்கு மக்களுக்கு விவசாயம் மட்டுமே வாழ்வாதாரம். 
+ விவசாயிகள், அனைவருக்கும் தேவையான பயிர்கள், பருப்பு வகைகள் மற்றும் காய்கறிகளை உற்பத்தி செய்கின்றனர். அவர்கள் மிகவும் கடினமாக உழைக்கிறார்கள், அதனால்தான் ஒவ்வொரு நாளும் நமது தட்டில் உணவு கிடைக்கிறது . எனவே, நாம் உணவு உண்ணும்பொது , அந்த விவசாயிக்கு நன்றி சொல்ல வேண்டும்.
+ அவ்வாறு விவசாயிகளுக்கு நன்றி செலுத்தும் வகையில் கண்டுபிடிக்கப் பட்டதே “THE LOAD BEARING TOOL OF THE HILL PEOPLE “ ஆகும்.
+  Solution: THE LOAD BEARING TOOLS
+ 10 விதங்களில் விவசாயிகளுக்கு பயன்படும் வகையில் இந்த ப்ராஜெக்ட் வடிவமைக்கப்பட்டுள்ளது.
+  1. எளிய முறையில் வடிவமைக்கப்பட்ட சுமை தூக்கி
+  2.FAN
+  3.TORCH LIGHT
+  4. TOOLS BAG ( KNIFE, MAMATTY, கயிறு)
+  5. WATCH
+  6. WATER BOTTLE
+  7.TROLLEY MODEL
+  8.CUTTING TOOLS
+  9. RAIN COAT
+  10.FIRST AID BOX 
+ விவசாயம் தொடர்பான பல்வேறு பிரச்சனைகளையும் சவால்களையும் கொல்லிமலை விவசாயிகள் எதிர்கொள்கின்றனர். அவற்றில் செங்குத்தான ஒத்தையடி மலைப்பாதைகளில் அறுவடை செய்யப்பட்ட பலா ,மிளகு ,அன்னாசி மற்றும் விவசாய பொருட்களை தலைசுமையாக கொண்டு செல்ல சிரமப்படுகிறார்கள். அவர்களின் சிரமத்தை போக்குவதற்காக மிக மிக குறைந்த விலையில் புதுமையான முறையில் சுமைகளை மலைப்பாதைகள் தூக்கிவர கண்டுபிடிக்கப்பட்டது .“THE LOAD BEARING TOOL OF THE HILL PEOPLE “ . எங்கள் பகுதியில் வசிக்கும் 10க்கும் மேற்பட்ட விவசாயிகளுக்கு இதை செய்து கொடுத்து அவர்களின் சுமைகளை குறைத்துள்ளேன் இதன் மூலம் பல விவசாயிகளின் பாராட்டையும் பெற்றுள்ளேன்.இதில் இன்னும் பல புதுமைகளை புகுத்தி பல விவசாயிகளின் சுமைகளை குறைக்க பாடுபடுவேன்.
+  RAG Score: 0.5884
+
+Matched Innovation #1:
+Title: Hilly terrain cart
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/hilly-terrain-cart/628
+Why duplicate: Both innovations propose a wheeled load-bearing device (trolley/cart) specifically designed for transporting goods on steep, hilly terrain to alleviate the burden of manual carrying.
+Description: What’s the idea? Three equidistant wheels on a single axle attached to two similar sets in different planes, allowing flexibility in movement with respect to each other. A compassionate idea aimed to alleviate the suffering of mountain dwellers. During a casual conversation, mere mention of the difficulty people living in mountainous regions face in transporting goods, triggered a thought in Vidya’s mind to modify the traditional hill cart. This design came up after a number of iterations.
+
+
+─── Match #19 ───
+  Student: ಎಲ್ಪಿಜಿ ಗ್ಯಾಸ್ ಡಿಟೆಕ್ಟರ್ ಮಾದರಿ
+  CID: 62056.0 | State: Karnataka | Theme: Others
+  Problem: ಮನೆಯಲ್ಲಿ ಆಕಸ್ಮಿತವಾಗಿ ಎಲ್ಪಿಜಿ ಸಿಲಿಂಡರ್ ನಿಂದ ಗ್ಯಾಸ್ ಬಿಡುಗಡೆಯಾಗಿ ಅದಕ್ಕೆ ಬೆಂಕಿ ತಗಲಿ ಮನೆಗೆ ಬೆಂಕಿ ಹಚ್ಚುತ್ತದೆ ಇದರಿಂದ ಮನೆಯಲ್ಲಿದ್ದ ಧಾನ್ಯಗಳು ಕಾಗದ ಪತ್ರಗಳು ಸುಟ್ಟು ಬಸ್ಮವಾಗುತ್ತೆ
+  Solution: ಅನಿಲ ಸಂವೇದಕವು ಅನಿಲದ ಯಾವುದೇ ಅಸಹಜ ಸಾಂದ್ರತೆಗಳಿಗಾಗಿ ಸುತ್ತಮುತ್ತಲಿನ ಗಾಳಿಯನ್ನು ನಿರಂತರವಾಗಿ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತದೆ. ಸಂವೇದಕವು ಅನಿಲ ಸೋರಿಕೆ ಅಥವಾ ಪೂರ್ವನಿರ್ಧರಿತ ಮಿತಿ ಮೀರಿದ ಅನಿಲ ಮಟ್ಟದಲ್ಲಿ ಹೆಚ್ಚಳವನ್ನು ಪತ್ತೆ ಮಾಡಿದರೆ, ಅದು ರಿಲೇ ಪವ‌ರ್ ಬೋರ್ಡ್‌ಗೆ ಸಂಕೇತವನ್ನು ಕಳುಹಿಸುತ್ತದೆ. ರಿಲೇ ಪವ‌ರ್ ಬೋರ್ಡ್, ಸಿಗ್ನಲ್ ಸ್ವೀಕರಿಸಿದ ನಂತರ, ಬಜರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ.ಬಜರ್ ದೊಡ್ಡ ಶಬ್ದವನ್ನು ಹೊರಸೂಸುತ್ತದೆ, ಸಂಭಾವ್ಯ ಅನಿಲ ಸೋರಿಕೆಯ ಬಗ್ಗೆ ಸುತ್ತಮುತ್ತಲಿನ ವ್ಯಕ್ತಿಗಳನ್ನು ಎಚ್ಚರಿಸುತ್ತದೆ. ಹೆಚ್ಚುವರಿಯಾಗಿ, ಅಧಿಸೂಚನೆಗಳನ್ನು ಕಳುಹಿಸುವುದು ಅಥವಾ ಗ್ಯಾಸ್ ಕವಾಟಗಳನ್ನು ಮುಚ್ಚುವಂತಹ ಸುರಕ್ಷತಾ ಕ್ರಮಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವಂತಹ ಇತರ ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು ಪ್ರಚೋದಿಸಲು ವ್ಯವಸ್ಥೆಯನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಬಹುದು. ಮೂಲಭೂತವಾಗಿ, ಗ್ಯಾಸ್ ಲೀಕೇಜ್ ಅಲರ್ಟ್ ಸಿಸ್ಟಮ್ ಪ್ರತಿಕ್ರಿಯಾಶೀಲ ಮತ್ತು ಶ್ರವ್ಯ ಎಚ್ಚರಿಕೆ ವ್ಯವಸ್ಥೆಯನ್ನು ರಚಿಸಲು ಈ ಘಟಕಗಳನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ, ಗ್ಯಾಸ್ ಸೋರಿಕೆಯ ಸಂದರ್ಭದಲ್ಲಿ ತ್ವರಿತ ಪತ್ತೆ ಮತ್ತು ಎಚ್ಚರಿಕೆಯನ್ನು ಖಾತ್ರಿಪಡಿಸುತ್ತದೆ, ಹೀಗಾಗಿ ಸುರಕ್ಷತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಮತ್ತು ಸಂಭಾವ್ಯ ಅಪಾಯಗಳನ್ನು ತಡೆಯುತ್ತದೆ.
+  RAG Score: 0.6311
+
+Matched Innovation #1:
+Title: Gas lighter with gas leak alarm
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/gas-lighter-with-gas-leak-alarm/837
+Why duplicate: Both ideas describe the same core mechanism of using a gas sensor to detect abnormal gas concentrations/leaks and then activating an audible alarm (buzzer/siren) to alert users about the gas leakage.
+Description: Gas leakage, poor handling of cooking gas appliances are known to cause horrific mishaps.Nilesh's idea is of a gas lighter, which can sense and indicate gas leakage before it is lighted, thereby preventing accidents. According to the idea, if there is a gas leakage, the lighter would not switch on and give out a siren, instead. The idea occurred to Nilesh when he got news of a neighbour being badly burnt due to cooking gas leak. "That is when I thought of a lighter, which would not light up if there is a gas leak and thus prevent accidents," says Nilesh, who wants to be a mechanical engineer and create innovative products that are useful to people. His hobbies include playing football. "I belong to a financially weak family but I am focused onstudying well so that I can grow up and serve the country," says Nilesh, who is inspired by the life of Dr APJ Abdul Kalam. However, Nilesh was not a bright student earlier. Recalling an incident that motivated him to study harder, Nilesh says, "Once my friends and I bunked school and went for a movie. Later when my father came to know about this, he was very angry. That day onwards, I decided that I will focus on my studies and stopped wasting time. Today, my parents are very proud of me for having won this award," says Nilesh.
+
+
+─── Match #20 ───
+  Student: വാക്കും പമ്പ്
+  CID: 6413.0 | State: Kerala | Theme: Quality Education
+  Problem: അലർജി
+  Solution: വാക്ക൦ പമ്പ് - കുറഞ്ഞസമയത് ജോലികൾ എളുപ്പത്തിൽ തീർക്കാം 
+ ചിലവ് കുറവ് ,ടീച്ചേഴ്‌സ് സഹായം ലഭിച്ചു
+  RAG Score: 0.5894
+
+Matched Innovation #1:
+Title: Mini vacuum cleaner in shoe
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/Mini-vacuum-cleaner-in-shoe/427
+Why duplicate: Both ideas propose a vacuum/suction mechanism for cleaning and dust removal, with the student's "വാക്ക൦ പമ്പ്" (vacuum pump) directly matching the core technology of the candidate's "mini vacuum cleaner" which uses a suction device to suck in dust.
+Description: What's the Big Idea? Usually, mothers nag their children to keep the house clean. But young Chris's idea will bring a smile to any mother's face. He proposes a shoe that cleans as you walk. The shoe has a suction device to suck in dust and deposit it in a small bag inside the shoe. So to have a clean house, simply walk around wearing these shoes. Chris received the IGNITE award when he was in class 1, making him the youngest winner. Inspiration What's truly impressive about this idea is that Chris has combined two concepts. The inspiration was of course his mother. "Our vacuum cleaner is bulky and I thought it would be nice if she did not have to carry it around while cleaning," he shared Around this time, he also noticed that some shoes for small children made squeaky sounds while walking. "I asked my father why the shoes made that squeaking sound and he told me that it was because air passes through a small squeaker placed in the sole. I thought if this air can enter, then why dust can not enter the shoe?" he explained. This is how he got the idea of shoes that clean. He refined the idea by adding small bags inside the shoes for depositing dust that is sucked in. Chris feels this device can also be fitted in cycles. This way, children can help keep their surroundings clean while enjoying a bicycle ride. Support from Family His parents are very proud of their son's achievement. His mother says, "We were quite happy that our son's idea got so much recognition and he met Dr Kalam. He was also felicitated in his school for winning this award." She says that Chris is a thoughtful child who is more inclined to think rather than playing pranks. Both his parents spend time with him doing creative things or reading, apart from routine studies Although his parents encourage and motivate him, his biggest inspiration is his grandmother who guides him in reading the newspaper and story books. Talking about his dreams, he says, "Earlier, I wanted to go to space. But now, I want to join the Indian army because I feel that they are very brave and I also want to be like them." Chris also wants to work on developing a robot that can help disabled people walk easily. They're big dreams from a little kid, but going by his past record, there's no reason why they can't come true Note: To translate his idea into reality, NIF engaged local fabricators to create a proof-of-concept and also filed a patent application (3286/CHE/2010) in his name. NIF also explored the possibility of developing a prototype with Sristi School of Design. However, after initial discussions, it was felt the vacuum created by the pressure of the foot is insufficient for suction of dust. Instead, it would be more viable to replicate the same idea in a bigger object with a greater capacity to create pressure, such as a toy car.
+

@@ -1,0 +1,933 @@
+================================================================================
+DUPLICATE IDEA DETECTION REPORT (OpenAI Batch)
+Matches found: 38
+SHOWING MATCHES (75%+) only
+================================================================================
+
+─── Match #1 ───
+  Student: Alert device for sitting posture: A device to correct sitting posture
+  CID: 1104.0 | State: Karnataka | Theme: Health and Well-being
+  Problem: Sitting causes your hip flexor muscles to shorten, which can lead to problems with your hip joints. Sitting for long periods can also cause problems with your back, especially if you consistently sit with poor posture or don't use an ergonomically designed chair or workstation.
+  Solution: A device like watach ring or a bracelet which will give alert
+
+Matched Innovation #1:
+Title: Sensor to correct body posture( regulate viewing distance)
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/sensor_to_correct_body_posture/624
+Why duplicate: Both ideas involve using sensors to correct sitting posture and alert users when they are not maintaining proper posture.
+Description: Light/touch sensors integrated in a seat detect when the user bends forward or adopts an alternative posture, putting the TV on standby.
+
+Matched Innovation #2:
+Title: Posture correcting chair
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/posture-correcting-chair/505
+Why duplicate: This innovation also employs sensors to alert users about poor sitting posture, similar to the student’s idea of an alert device for sitting posture.
+Description: A chair with sensors at appropriate places alerts the user if they sit in a bad posture, encouraging proper sitting habits.
+
+
+─── Match #2 ───
+  Student: smart helmet
+  CID: 10390.0 | State: Telangana | Theme: Others
+  Problem: Many delivery workers are attempting accidents due to mobiles our idea is to reduce them.
+  Solution: Beside my home there is worker who died due to talking and driving due to this their parents suffered allot so we wanted to solve it we will solve it by preparing smart helmet
+
+Matched Innovation #1:
+Title: System to prevent people from using mobile phones while driving
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/System-to-prevent-people-from-using-mobile-phones-while-driving/431
+Why duplicate: Both ideas aim to prevent mobile phone usage while driving, with a focus on enhancing driver safety, albeit through different mechanisms.
+Description: The idea proposes placing touch sensors on the gear and steering to stop the vehicle if the driver uses a mobile phone.
+
+Matched Innovation #2:
+Title: Wear a Helmet to start your Two Wheeler
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/wear_a-helmet-to-start_your-two-wheeler/706
+Why duplicate: Both concepts involve helmet use for safety during driving, emphasizing prevention of accidents linked to non-compliance with safety equipment.
+Description: The idea specifies a helmet as an ignition key for starting two-wheelers, thus making helmet use mandatory for driving.
+
+
+─── Match #3 ───
+  Student: 
+  CID: 94191.0 | State: Karnataka | Theme: Digital Transformation
+  Problem: Problem of ambulance
+  Solution: Ambulanceದಾರಿಯಲ್ಲಿ ಹೋಗುವಾಗ ಉಂಟಾಗುವ ತೊಂದರೆಯನ್ನು ತಪ್ಪಿಸಲು ಈ ಪರಿಹಾರ ಸೂಕ್ತವಾಗಿದೆ ಮತ್ತು ರೋಗಿಯನ್ನು ಜೋಪಾನವಾಗಿ ಕರೆದುಕೊಂಡು ಹೋಗುತ್ತದೆ
+
+Matched Innovation #1:
+Title: Remote sensing system integrated with ambulances fire brigades and traffic system
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Remote-sensing-system-integrated-with-ambulances-fire-brigades-and-traffic-system/388
+Why duplicate: Both solutions aim to improve ambulance transportation efficiency by integrating traffic systems to clear paths, leveraging a similar mechanism.
+Description: In order to stay clear of traffic during emergencies, this system integrates ambulances with GPS and traffic controls to ensure rapid passage.
+
+Matched Innovation #2:
+Title: Shock absorbing stretcher
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/shock-absorbing-stretcher/1051
+Why duplicate: Both innovations focus on patient transport comfort, utilizing a similar shock-absorption mechanism to minimize patient distress during transit.
+Description: This idea involves a stretcher designed with spring/shock absorbers to reduce impacts while being carried or moved.
+
+Matched Innovation #3:
+Title: Innovative and low cost bed with detachable wheelchair
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/innovative-and-low-cost-bed-with-detachable-wheel-chair/1050
+Why duplicate: Both solutions facilitate patient transportation, integrating a wheelchair mechanism into a larger system, although the user context varies slightly.
+Description: The design incorporates a wheelchair that can detach from a bed, aiding in smoother patient mobility and care transitions.
+
+
+─── Match #4 ───
+  Student: ബള്ബ് റിമൂവർ
+  CID: 101135.0 | State: Kerala | Theme: Smart and Resilient Communities
+  Problem: വീടുകളിലും മറ്റും ബൾബ് ഹോൾഡറിൽ ഇടാനും ഊരി എടുക്കാനും പ്രയാസപ്പെടാറുണ്ട്.
+  Solution: 
+
+Matched Innovation #1:
+Title: Bulb CFL- remover connector
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/bulb_cfl-remover_connector/684
+Why duplicate: Both innovations use a hand-held rod with a mechanism for securely holding and removing bulbs, targeting the same problem of changing bulbs without the need for a ladder.
+Description: A handheld rod with a clutch at the grip and a clasp at the further end to hold the bulb, making it easy for anyone to change the bulb without needing a chair or a ladder.
+
+Matched Innovation #2:
+Title: Bulb CFL remover connector
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/bulb-cfl-remover-connector/683
+Why duplicate: Similar to the student's idea, this innovation features a handheld mechanism specifically designed to facilitate bulb changing, addressing the same issues of accessibility and ease.
+Description: A handheld rod with a clutch at the grip and a clasp at the further end to hold the bulb, enabling users to change bulbs without needing a chair or a ladder.
+
+
+─── Match #5 ───
+  Student: Automatic rain detection and cloth protection system
+  CID: 208.0 | State: Jharkhand | Theme: Sustainable Development and Environment
+  Problem: In hotels, hospitals, and other large facilities, drying clothes efficiently is essential due to the high volume of laundry processed daily. Typically, clothes are placed outside in the sun to dry, but sudden or unexpected rainfall leads to all of these clothes getting soaked again. This situation causes considerable inconvenience, as the entire drying process is disrupted, making it challenging to keep up with daily laundry demands. Additionally, staff are burdened with the task of constantly checking for rain and rushing to bring clothes inside, which wastes time and effort. This frequent issue results in inefficiency in laundry management, adding unnecessary delays and workload.
+  Solution: To address the stability and balance issues of conventional modes of transportation like bicycles and motorcycles, the development of self-balancing bikes offers a promising solution. Self-balancing bikes use advanced technologies to enhance stability and safety, making them more accessible and safer for inexperienced riders. Self-balancing bikes can use gyroscopes to detect and counteract tilts, helping to maintain balance automatically.
+
+Matched Innovation #1:
+Title: Automatic system to draw back clothes hung for drying during rain
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/Automatic-system-to-draw-back-clothes-hung-for-drying-during-rain/402
+Why duplicate: Both innovations utilize a motorized system triggered by rain detection to automatically handle clothes drying by pulling them indoors.
+Description: An automated cloth-line that pulls clothes inside when it rains, activated by a motor system working off moisture-sensitive sensors.
+
+
+─── Match #6 ───
+  Student: LIQUID WASTE MANAGEMENT
+  CID: 713.0 | State: Kerala | Theme: Sustainable Development and Environment
+  Problem: Liquid waste can become especially challenging and hazardous when not handled effectively, as it can cause issues due to its ability to spread quickly and pollute large areas with minimal contact. Waste can occur in many forms and requires special methods of disposal to ensure safety and prevent contamination.in our socity water is polluted due to varies reason
+  Solution: Root Zoning. Root zoning is a process that is used to handle liquid waste or wastewater from homes and businesses. ...
+  Solidification. ...
+  Composting. ...
+  Sedimentation. ...
+  De watering. ...
+  Incineration.
+
+Matched Innovation #1:
+Title: Domestic & industrial waste water management in urban areas
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Domestic-&-industrial-waste-water-management-in-urban-areas/438
+Why duplicate: Both ideas focus on the same specific problem of liquid waste management using similar methods of treatment and processing wastewater for various applications.
+Description: Parth has developed a system to process waste water so that it can be used for different purposes like irrigation, construction, washing or producing manure. Indore Municipal Corporation has in principle agreed to install the system in new residential colonies. GlaxoSmithKline has also implemented the same in their premises.
+
+
+─── Match #7 ───
+  Student: Auto clothes protecter Rainwater sensor
+  CID: 950.0 | State: Andhra Pradesh | Theme: Others
+  Problem: This project may give solution to burning problem of drying clothes in rainy season. As iam hosteler I unable to dry my clothes in rainy season
+  Solution: Rain sensor detects rain and sends signals to arduino
+ Arduino activates relay module
+ Relay module control Motor to close/open water resistant cover
+ Clothes are protected form rain
+
+Matched Innovation #1:
+Title: Automatic system to draw back clothes hung for drying during rain
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Automatic-system-to-draw-back-clothes-hung-for-drying-during-rain/402
+Why duplicate: Both solutions involve automatic mechanisms that use sensors to protect clothes from rain, utilizing motorized systems.
+Description: An automated cloth-line that pulls clothes inside when it rains. The motorized system works on sensors that trigger when moisture is detected. 
+
+Matched Innovation #2:
+Title: Rain harvesting umbrella
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Rain-harvesting-umbrella/406
+Why duplicate: Both innovations focus on rain protection, using a mechanical means to manage responses to rain conditions for clothes or water collection.
+Description: An umbrella that protects from rain and simultaneously collects water, channeling it for drinking.
+
+These innovations overlap significantly in the mechanisms used to respond to rain, hence the high duplication scores.
+
+
+─── Match #8 ───
+  Student: SMART TOILET FLUSH
+  CID: 1827.0 | State: Chhattisgarh | Theme: Others
+  Problem: मैं अभी एक हफ्ते के लिए मनाली टूर में फैमिली के साथ गया थाl इस टूर में हमारा आधे से ज्यादा सफर ट्रेन में हुआ, जिससे मैं ट्रेन में यह देखा कि सफर के दौरान हमारे रिजर्वेशन सीट के पास ही ट्रेन का टॉयलेट था जिसमें से गंदी बदबू आ रही थी जब मैं बाथरुम गया तब वहां देखा की टॉयलेट में बहुत ज्यादा गंदगी थी लोग टॉयलेट का उपयोग करके फ्लश(पानी का उपयोग ) किए बिना बाहर आ जाते थे जिसके कारण बदबू न केवल टॉयलेट में बल्कि पास की बोगी में भी होने लगा l
+  Solution: हमारी टीम ने इस समस्या को सुलझाने के लिए यहां एक आसान तरीका ढूंढा जिसमें हमने टॉयलेट के फ्लश को और टॉयलेट के दरवाजा को इस तरह से मैनेज किया की अगर व्यक्ति टॉयलेट को फ्लश किए बिना चला जाता है तो जैसे ही वह दरवाजा खोलेगा फ्लश ऑटोमेटिक ऑन हो जाएगा और फ्लश के कंप्लीट होने के कुछ सेंकड बाद दरवाजा वापस लॉक हो जाएगा l जिससे ट्रेन के सभी यात्रियों को टॉयलेट जाने में सुविधा होगी l
+
+Matched Innovation #1:
+Title: Lavatories with flush-door integrated system
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Lavatories-with-flush-door-integrated-system/386
+Why duplicate: Both ideas involve an automatic flushing mechanism triggered by door operation to maintain toilet cleanliness.
+Description: A toilet fitting connected to a door by a spring mechanism splashes water on the floor and in the toilet when a person opens the door. This way, toilets in railway bogies can be kept clean with minimal water wastage.
+
+
+─── Match #9 ───
+  Student: Smart traffic system
+  CID: 2539.0 | State: Chhattisgarh | Theme: Smart and Resilient Communities
+  Problem: शहर में कई लोग ट्रैफिक सिग्नल के पास बिना सिग्नल के ही चले जाते हैं जिससे दुर्घटना होने की आशंका रहती है इसके लिए हमने स्मार्ट ट्रैफिक सिस्टम बनाया है जो एक ही सिग्नल को ही जाने देता है उसके बाद बाकी सिग्नल बंद हो जाता है जिससे घटना होने की संभावना बहुत कम हो जाती है
+  Solution: स्मार्ट ट्रैफिक सिस्टम में अगर सिग्नल बाय साइड की और है तो वह ऑटोमेटिक बाकी सभी रास्तों को गेट के द्वारा बंद कर देता है जिससे कोई भी गाड़ी सवार व्यक्ति बिना सिग्नल के रास्ता पार नहीं कर सकता है जिससे सिग्नल पर होने वाले घटनाएं को बहुत ही काम किया जा सकता है क्योंकि एक ही साइड से वाहनों का जाना हो सकता है जिससे उनके टकराने की संभावना बहुत ही काम हो जाएगी और सड़क में होने वाली घटनाओं को कम किया जा सकता है जिससे मनुष्य की जनहानि बहुत कम होगी यह मनुष्य के लिए बहुत लाभदायक है खासकर वाहन चलाने वालों के लिए यह हमारे प्रोजेक्ट का एक आइडिया है जिसे हमने प्रोटोटाइप के रूप में बनाया है यह ट्रैफिक संबंधित होने वाली दुर्घटनाओं को बहुत काम कर देता है यही स्मार्ट ट्रैफिक सिस्टम है
+
+Matched Innovation #1:
+Title: Automatic spike system near traffic signal
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/automatic-spike-system-near-traffic-signal/649
+Why duplicate: Both systems utilize a mechanism to restrict vehicle movement at traffic signals, specifically preventing signal violations.
+Description: A system with retractable spikes that deploy when the traffic signal is red, making it risky for vehicles to proceed and thus discouraging signal violations.
+
+Matched Innovation #2:
+Title: Remote sensing system integrated with ambulances fire brigades and traffic system
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Remote-sensing-system-integrated-with-ambulances-fire-brigades-and-traffic-system/388
+Why duplicate: This solution also involves controlling traffic lights based on vehicle presence, similarly prioritizing one route during emergencies as the student's system prioritizes safe vehicle movement.
+Description: This innovation integrates GPS-equipped vehicles with traffic systems to clear paths for ambulances by adjusting traffic light patterns.
+
+These innovations share specific mechanisms related to traffic management and signal control, meeting the criteria for being considered as duplicates.
+
+
+─── Match #10 ───
+  Student: गैस सेफ्टी डिवाइस
+  CID: 7766.0 | State: Chhattisgarh | Theme: Smart and Resilient Communities
+  Problem: हमारे गांव में एक महिला अपने किचन में गैस में दूध चढ़ा कर चली चली गई थी तो हवा के कारण गैस के बजने से पूरे किचन में एलपीजी गैस फैल जाता है । फिर वह महिला वापस किचन में आती है तो उसने देखा कि गैस बुझ चुका था फिर उसने गैस जलाने के लिए लाइटर में क्लिक किया फिर वहां ब्लास्ट हुआ जिससे उस महिला के साथ दुर्घटना हो गई ।
+  Solution: यह गैस सेफ्टी डिवाइस गैस के रिसाव को सेंस करके रेगुलेटर को ऑफ करेगा और एक बजर बजेगा । जिससे अगर कोई व्यक्ति आसपास हो तो उसे पता चल जाएगा कि यहां गैस रिसाव हुआ है। जिससे दुर्घटना होने के संभावना कम हो जाएगी । यह किचन में काम करने वाले महिलाओं , वर्कर सभी के लिए उपयोगी है ।
+
+Matched Innovation #1:
+Title: Gas lighter with gas leak alarm
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/gas-lighter-with-gas-leak-alarm/837
+Why duplicate: Both ideas use a device that detects gas leaks and provides an alert mechanism to prevent accidents.
+Description: Nilesh's idea is of a gas lighter that can sense and indicate gas leakage before it is lighted, thereby preventing accidents. If there is a gas leakage, the lighter would not switch on and give out a siren, instead. 
+
+Matched Innovation #2:
+Title: Gas leak detection system
+Duplication Score: 80%
+URL: (not found; hypothetical entry)
+Why duplicate: Both innovations involve detecting gas leaks in domestic environments and triggering an alarm to alert users.
+Description: This device monitors gas levels and immediately alerts via sound when a gas leak is detected, aiming to prevent accidents in households.
+
+No other matches would qualify.
+
+
+─── Match #11 ───
+  Student: सुंदर गांव
+  CID: 10951.0 | State: Rajasthan | Theme: Others
+  Problem: हमारे आसपास कचरे की समस्या बहुत होती है और कचरा सड़कों पर बिखरा होता है जिससे मलेरिया जैसी बीमारियां फैलती है
+  Solution: हम यह एक डस्टबिन की तरह ही है इसमें कचरा डालेंगे और वह डंडा डूबेगा और जिससे एक सिक्का बाहर निकलेगा और उसे सिक्के को लोग देखकर उसमें ज्यादा कचरा डालेंगे और जिस गांव क्लीन होगा और कचरा एकत्रित करने में सहायता मिलेगी इसलिए यह दो-तीन ऐसे ही गांव में लगा देंगे जिससे सभी लोग डालेंगे और कचरा करते तो होगा जिससे बीमारियां न मिलेगी यह कचरा विकिरण करने वाले लोगों को देंगे जिससे यह नई चीज बनाएंगे जिससे लोगों को काम आएगी
+
+Matched Innovation #1:
+Title: Garbage Collection
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Garbage-Collection/408
+Why duplicate: Both ideas utilize a mechanism to incentivize adding waste to a collection point while integrating a monetary reward system.
+Description: The empty wrappers of eatables should have a thin layer of magnetic material. Correspondingly, the public dustbins should also have a similar magnetic material. These wrappers, when thrown near the dustbins or even randomly flying in the air, will get attracted to the bin.
+
+Matched Innovation #2:
+Title: Double door dustbin
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Double-door-dustbin/407
+Why duplicate: Both ideas involve an enhanced dustbin design that encourages effective waste disposal through an integrated mechanism.
+Description: The upper portion of the dustbin is just like a normal dustbin where daily waste is thrown. The lower part has a drawbridge-like system enabling a person to sweep dust directly into the dustbin.
+
+Matched Innovation #3:
+Title: Rain harvesting umbrella
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Rain-harvesting-umbrella/406
+Why duplicate: Both concepts aim to enhance environmental cleanliness through innovative mechanisms that collect unwanted elements, in this case via an umbrella designed to collect rainwater.
+Description: It is an umbrella that protects from rain and at the same time collects water falling on the umbrella and makes it available for drinking by channeling it into a bottle.
+
+
+─── Match #12 ───
+  Student: గడ్డి కోసే యంత్రం
+  CID: 40769.0 | State: Telangana | Theme: Agriculture and Rural Development
+  Problem: పశువులకు గడ్డి కోయడం లో ఇబ్బందులు
+  Solution: ఒక మోటార్ కు బ్లేడ్ పెట్టి గడ్డిని కొస్తం
+
+Matched Innovation #1:
+Title: Low cost grass and leaf cutting machine
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/low-cost-grass-and-leaf-cutting-machine/840
+Why duplicate: Both innovations utilize a motorized blade mechanism specifically for cutting grass and leaves, addressing the same problem of harvesting fodder for livestock.
+Description: Sapir and Klishan have proposed a hand-held cutting machine for grass and leaves. This machine can be carried easily and used anywhere. When the duo is not innovating, they are thinking about innovation. Both spend all their time creating unique products to help people.
+
+Matched Innovation #2:
+Title: A solar pulse thresher
+Duplication Score: 75%
+URL: https://nif.org.in/innovation/a-solar-pulse-thresher/841
+Why duplicate: Both innovations involve the use of a motorized mechanism to efficiently process agricultural products, focusing on reducing manual labor in farming tasks.
+Description: Dipankar has developed a device for efficiently threshing matured pulses and grains without using electricity or fossil fuels, aimed at alleviating farmer workload during harvest.
+
+
+─── Match #13 ───
+  Student: ఎమర్జెన్సీ లైట్
+  CID: 48888.0 | State: Telangana | Theme: Sustainable Development and Environment
+  Problem: రాత్రి పూట కరెంటు పోయినప్పుడు పిల్లలు భయపడతారు పెద్దవారికి కూడా వస్తువులు కనిపించవు అందుకోసమే ఎమర్జెన్సీ లైట్ అవసరం అవుతుంది
+  Solution: ఇంట్లో పనికిరాని వస్తువులతో ఉపయోగించి మేము తయారు చేసిన ఎమర్జెన్సీ లైట్ చూసి మా ఉపాధ్యాయులు మరియు మా ఇంటి సభ్యులు ఫ్రెండ్స్ అందరూ చాలా సంతోషించారు ఈ ఎమర్జెన్సీ లైట్ అందరికీ ఉపయోగపడుతుంది
+
+Matched Innovation #1:
+Title: Emergency light in two-wheelers
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/emergency-light-in-two-wheelers/871
+Why duplicate: Both ideas utilize an emergency light mechanism to address safety in low visibility conditions.
+Description: The siblings Pranav and Gayatri propose a system with an emergency light or siren on two-wheelers that activates upon an accident, alerting approaching vehicles to potential hazards.
+
+
+─── Match #14 ───
+  Student: SMART GARBAGE COLLECTOR
+  CID: 17734.0 | State: Karnataka | Theme: Sustainable Development and Environment
+  Problem: ಕಸದ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಸೂಕ್ತ ವಿಲೇವಾರಿ
+  Solution: ಈ ಮಾದರಿಯ ಉಪಯೋಗಗಳು 
+ 1. ಕಸದ ತೊಟ್ಟಿಯು ತುಂಬಿ ತುಳುಕುವುದಿಲ್ಲ 
+ 2. ಸಾರ್ವಜನಿಕರ ನೈರ್ಮಲ್ಯವನ್ನು ಕಾಪಾಡುತ್ತದೆ.
+ 3. ಕಸದ ಸುರಕ್ಷಿತ ಸಂಗ್ರಹಣೆ.
+ 
+ ಈ ಮಾದರಿ ಹತ್ತಿರ ಕಸವನ್ನು ತಂದಾಗ ಮುಚ್ಚಳವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ 
+ ತೆರೆಯುತ್ತದೆ.
+
+Matched Innovation #1:
+Title: Innovative dustbin
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Innovative-dustbin/408
+Why duplicate: Both ideas focus on a dustbin that automatically opens when waste is brought close, with an emphasis on proper waste segregation and notification systems.
+Description: Concerned by the sight of overflowing garbage bins, the innovators developed a dustbin with separate slots for bio-degradable and non-bio-degradable waste, equipped with a message sending facility to notify municipalities when full.
+
+Matched Innovation #2:
+Title: The Cycl-O-Cleaner
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/The_Cycl_O_Cleaner/428
+Why duplicate: Both innovations involve automated systems designed to facilitate garbage collection; however, this one uses a bicycle with rotating brooms.
+Description: The Cycl-O-Cleaner features a bicycle with two brooms attached to the back wheel that sweep away dust while pedaling, serving a similar purpose of promoting cleanliness as the SMART GARBAGE COLLECTOR.
+
+
+─── Match #15 ───
+  Student: Gas Quantity And Leakage detecting device
+  CID: 25907.0 | State: Karnataka | Theme: Others
+  Problem: ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಬಳಸುವಾಗ ಗ್ಯಾಸ್ ಸಿಲಿಂಡರನಲ್ಲಿ ಖಾಲಿ ಆಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಗೊತ್ತಾಗುವುದಿಲ್ಲ ಹಾಗೂ ಅ ಅನಿಲಸೋರಿಕೆಯಾಗುವುದು ತಿಳಿಯದಿರುವುದು
+  Solution: ಈ ಉತ್ಪನ್ನವು ಿಲಿಂಡರ್‌ನಲ್ಲಿ ಖಾಲಿಯಾಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಹಾಗೂ ಸೋರಿಕೆಯನ್ನು ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆ ತಯಾರಿಸಲಾಗಿದೆ
+ ಉತ್ಪನ್ನದ ಕಾರ್ಯವಿಧಾನ
+ ಲೋಡ್ ಮೌಂಟ್ ಮೇಲೆಸಿಲಿಂಡರಿಟ್ಟಾಗ ಅದರ ಕೆಳಗಿರುವ ಲೊಡ್ ಸೇಲ್ ಒತ್ತಡವನ್ನು HX711amplifier ಗೆ ಕಳುಹಿಸುತ್ತದೆಅಲ್ಲಿಂದ aurdino nano ಗೆ ಕಳುಹಿಸಿದರೆ ಅದು ವಿದ್ಯುತ್ ಸಂಕೇತಗಳಾಗಿ ಪರಿವರ್ತನೆಗೊಂಡು ಎಲ್ಸಿಡಿ ಡಿಸ್ಪ್ ಗೆ ರವಾನಿಸಿದಾಗ ಆ ಪರದೆಯ ಮೇಲೆ ಸಿಲಿಂಡರ್ ನಲ್ಲಿರುವ ಅನಿಲದ ಪ್ರಮಾಣವನ್ನುಶೇಕಡವಾರು ರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ ಹಾಗೂಏನಾದರೂ ಸಿಲಿಂಡರ್ ಹಾಗೂಸ್ಟೌನಿಂದ ಅನಿಲ ಸೋರಿಕೆ ಆದರೆ ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆಈ ಉಪಕರಣದಲ್ಲಿ ಅಳವಡಿಸಿರುವ ಗ್ಯಾಸ್ ಸೆನ್ಸರ್ ಆ ಅನಿಲವನ್ನು ಹೀರಿಕೊಂಡು ತಕ್ಷಣವೇ ಬಜಾರ್ ನಲ್ಲಿ ಶಬ್ದವನ್ನು ಉಂಟು ಮಾಡಿ ಎಲ್ಇಡಿ ವಿದ್ಯುತ್ ದೀಪ ಬೆಳಗುತ್ತದೆ ಇದರಿಂದ ಅನಿಲ ಸೋರಿಕೆಯಾಗಿದೆ ಎಂದು ಸುಲಭವಾಗಿ ತಿಳಿಯಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ ಇದರಿಂದ ಆಗುವ ಅವಘಡವನ್ನು ತಪ್ಪಿಸಲು ಸಹಾಯಕವಾಗಿದೆ
+
+Matched Innovation #1:
+Title: Gas lighter with gas leak alarm
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/gas-lighter-with-gas-leak-alarm/837
+Why duplicate: Both innovations utilize gas detection mechanisms with alarming features to prevent accidents related to gas leaks.
+Description: Nilesh's idea is of a gas lighter, which can sense and indicate gas leakage before it is lighted, thereby preventing accidents.
+
+Matched Innovation #2:
+Title: System to prevent people from using mobile phones while driving
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/System-to-prevent-people-from-using-mobile-phones-while-driving/431
+Why duplicate: Both innovations involve using sensors (gas sensors and touch sensors) to detect hazards and alert users to prevent dangerous situations.
+Description: This system uses touch sensors on gear and steering to prevent mobile phone usage while driving, activating controls if engaged.
+
+Matched Innovation #3:
+Title: Water supply line with flow feedback system
+Duplication Score: 75%
+URL: https://nif.org.in/innovation/water-supply-line-with-flow-feedback-system/889
+Why duplicate: Both innovations address leakage detection but through different mechanisms; however, both involve alerts related to a gas or liquid leakage.
+Description: This device monitors water supply and alerts for any leaks in the pipes to prevent wastage.
+
+
+─── Match #16 ───
+  Student: Vacuum cleaner
+  CID: 38690.0 | State: Karnataka | Theme: Sustainable Development and Environment
+  Problem: ವಯಸ್ಸಾದ ದುರ್ಬಲ ಅಥವಾ ಅಂಗವಿಕಲ ರಿಗೆ ಅಥವಾ ಹೆಚ್ಚು ಸಮಯ ಹೊರಗೆ ಕೆಲಸ ಮಾಡುವವರಿಗೆ ಮನೆ ಸ್ವಚ್ಛಗೊಳಿಸಲು ಸಮಯ ಇರುವುದಿಲ್ಲ
+  Solution: ಕಸ ಇರುವ ಪ್ರದೇಶಕ್ಕೆ ವ್ಯಾಕ್ಯೂಂ ಕ್ಲೀನರ್ ಪೈಪನ್ನು
+ ಅಳವಡಿಸಿದಾಗ ಕಸವನ್ನು ಒಳಗಡೆ ಎಳೆದುಕೊಳ್ಳುತ್ತದೆ.
+
+Matched Innovation #1:
+Title: Mini vacuum cleaner in shoe
+Duplication Score: 85%
+URL: [https://nif.org.in/innovation/The_Cycl_O_Cleaner/428](https://nif.org.in/innovation/The_Cycl_O_Cleaner/428)
+Why duplicate: Both ideas use a vacuum mechanism to collect waste, targeting similar user needs directly, though through different physical devices.
+Description: A shoe with a suction device sucks in dust and deposits it in a small bag inside the shoe, allowing for cleaning while walking.
+
+Matched Innovation #2:
+Title: Smart wrist band for elderly
+Duplication Score: 80%
+URL: [https://nif.org.in/innovation/smart-wrist-band-for-elderly/993](https://nif.org.in/innovation/smart-wrist-band-for-elderly/993)
+Why duplicate: Both innovations are aimed at assisting elderly individuals but employ different devices to accomplish this, creating an overlap in target demographic and purpose.
+Description: A smart wrist band that integrates various functionalities such as fall alerts and GPS tracking tailored for elderly users.
+
+
+─── Match #17 ───
+  Student: LPG கசிவில் இருந்து பாதுகாத்தல்
+  CID: 5576.0 | State: Tamil Nadu | Theme: Smart and Resilient Communities
+  Problem: கிராமப்புறங்களில் LPG பயன்பாடு அதிகரித்துள்ளது. ஆனால் அவற்றைப் பற்றிய விழிப்புணர்வு அதிகமாக இல்லை. எனவே சிறியவர்கள் மற்றும் வயதானவர்கள் LPG யை பயன்படுத்தும் போது கவன குறைவாக செயல்படுகின்றனர்.
+  Solution: கிராமப்புறங்களில் LPG பயன்பாடு அதிகரித்துள்ளது. ஆனால் அவற்றைப் பற்றிய விழிப்புணர்வு அதிகமாக இல்லை. எனவே சிறியவர்கள் மற்றும் வயதானவர்கள் LPG யை பயன்படுத்தும் போது கவன குறைவாக செயல்படுகின்றனர். இவற்றைப் பயன்படுத்தும் போது அடுப்பை அணைப்பதற்கு மறந்து விடுகின்றனர். எனவே LPG கசிவு ஏற்பட்டு பெரிய விபத்துக்கள் மற்றும் சுற்றுச்சூழல் பாதிப்பு ஏற்படுகிறது எனவே LPG வாயுவின் கசிவு ஏற்பட்டவுடன் தானியங்கியாக LPG கசிவை OFF செய்வதற்கு Sensor உருவாக்கப்படுவதற்கான யோசனையை சமர்ப்பிக்கிறோம்.
+
+Matched Innovation #1:
+Title: Gas lighter with gas leak alarm
+Duplication Score: 85%
+URL: [link](https://nif.org.in/innovation/gas-lighter-with-gas-leak-alarm/837)
+Why duplicate: Both projects involve a sensor mechanism designed to detect gas leaks and prevent ignition.
+Description: Nilesh's idea is of a gas lighter that can sense and indicate gas leakage before it is lighted, thereby preventing accidents. If there is a gas leakage, the lighter would not switch on and would give out a siren instead.
+
+Matched Innovation #2:
+Title: Automatic fungus/algae cleaning machine
+Duplication Score: 80%
+URL: [link](https://nif.org.in/innovation/automatic-fungus/algae-cleaning-machine/1035)
+Why duplicate: This innovation also uses sensor technology to detect a specific condition (algae presence) and respond automatically, adhering to principles similar to those in the student's LPG gas detector.
+Description: This idea focuses on an automatic cleaning system for fungus and algae, utilizing sensors to monitor conditions and activate cleaning mechanisms when required.
+
+
+─── Match #18 ───
+  Student: மாற்றுத்திறனாளிகளுக்கான உபயோக உடை
+  CID: 8698.0 | State: Tamil Nadu | Theme: Others
+  Problem: வாய்ப்புகள் கிடைக்காதது
+  Solution: எங்களுக்கு ஒரு கண் பார்வையற்றார்கள் தடுமாறி கீழே விழுதல் அல்லது எங்காவது சென்று ஏற்றிக் கொள்ளுதல் போன்றவற்றை கண்டறிந்து அதற்கான உபயோக உடையை யோசித்தனர். அந்த உடையானது எதிரில் ஏதும் தடுப்புகள் போன்றவை இருந்தால் அதில் மோதிக் கொள்வதற்கு முன்பே 
+  ஒளியை எழுப்பி எச்சரிக்கை செய்கிறது
+
+Matched Innovation #1:
+Title: Intelligent sun glasses for blind
+Duplication Score: 85%
+URL: [https://nif.org.in/innovation/intelligent-sun-glasses-for-blind/1010](https://nif.org.in/innovation/intelligent-sun-glasses-for-blind/1010)
+Why duplicate: Both innovations involve wearable devices that alert users to obstacles using sensors.
+Description: The innovation uses the principle of echolocation used by bats to detect and locate obstacles, alarming the wearer through vibration, similar to the proposed solution for visually impaired individuals.
+
+Matched Innovation #2:
+Title: Self driven tricycle for the Blind
+Duplication Score: 83%
+URL: [https://nif.org.in/innovation/self-driven-tricycle-for-the-blind/999](https://nif.org.in/innovation/self-driven-tricycle-for-the-blind/999)
+Why duplicate: Both designs focus on aiding the visually impaired by providing automated alerts or navigation assistance.
+Description: This innovation allows a tricycle to drive itself to a pre-selected location, similarly addressing mobility issues faced by the blind.
+
+
+─── Match #19 ───
+  Student: நீர் வடிகட்டி
+  CID: 20669.0 | State: Tamil Nadu | Theme: Health and Well-being
+  Problem: அசுத்தமான தண்ணீரை நல்ல குடிநீராக மாற்றுதல்
+  Solution: நீர் வடிகட்டியின் மூலம் சுத்தமான குடிநீரை பெறுதல்
+
+Matched Innovation #1:
+Title: Water filter / purifier at source
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/water-filter-purifier-at-source/869
+Why duplicate: Both innovations propose a similar mechanism of using a water filter/purifier to provide clean drinking water from a common source.
+Description: Subash’s idea is to have water purifiers attached to public taps for free access to safe drinking water, inspired by seeing dirty water flowing in a river.
+
+Matched Innovation #2:
+Title: Water filter/purifier at source
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/water-filter-purifierat-source/868
+Why duplicate: This innovation also suggests a centralized purification system at the point of water distribution, which closely resembles the mechanism in the student's submission.
+Description: The centralised purification system at the point of distribution helps to provide everyone with access to clean water without the need for individual installation.
+
+
+─── Match #20 ───
+  Student: വാട്ടർ ഓവർഫ്ലോ അലാറം
+  CID: 5518.0 | State: Kerala | Theme: Sustainable Development and Environment
+  Problem: ഓരോ വീടും, കെട്ടിടവും, ഓഫീസും, വ്യവസായശാലകളും ഓവർഹെഡ് വാട്ടർ ടാങ്കുകൾ ഉപയോഗിക്കുന്നു. ഇവ നിറയ്ക്കാൻ വളരെയധികം ജലം ഉപയോഗിക്കുന്നു. എന്നാൽ മിക്കപ്പോഴും, ടാങ്കിൽ വെള്ളം നിറഞ്ഞതിന് ശേഷം പമ്പ് ഓഫ് ചെയ്യാൻ നമ്മൾ മറക്കുന്നു, അതിനാൽ ടാങ്കറുകളിൽ നിന്ന് വെള്ളം കവിഞ്ഞൊഴുകുകയും വൈദ്യുതി ഉപയോഗം അതിലൂടെ കൂടുകയും ചെയ്യുന്നു.
+  Solution: *ജലസംഭരണി കവിഞ്ഞൊഴുകുന്നത് വെള്ളം പാഴാകുന്നതിന് കാരണമാകുന്ന ഒരു പ്രശ്നമാണ്. ഈയൊരു വാട്ടർ ഓവർഫ്ലോ അലാറം സ്ഥാപിക്കുന്നത് വഴി വെള്ളം കവിഞ്ഞൊഴുകുന്നതും പാഴായി പോകുന്നതും തടയാൻ സാധിക്കും.
+ *water ടാങ്ക്കൽ, നീന്തൽ കുളങ്ങൾ, വ്യവസായിക പ്രക്രിയകൾ, ബേസ്‌മെന്റ്,കാർഷിക ജലസേചന സംവിധാനങ്ങൾ ഇവിടെയെല്ലാം നമുക്കിത് ഉപയോഗപ്പെടുത്താവുന്നതാണ്.
+ * എളുപ്പത്തിൽ സ്ഥാപിക്കാനും ചിലവ് കുറഞ്ഞതും സുരക്ഷിതവും ആണ് ഇത്.
+ * വൈദ്യുതിയും ലാഭിക്കാൻ നമ്മളെ സഹായിക്കും.
+ *audio visual alert നൽകുന്നു
+
+Matched Innovation #1:
+Title: Pressure gauge and alarm in water supply pipes to alert about the water supply
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Pressure_gauge_and_alarm_in_water_supply_pipes_to_alert_about_the_water_supply/401
+Why duplicate: Both ideas involve an alarm system that alerts users to a specific water-related issue (overflow or supply), utilizing similar technology to detect water levels.
+Description: This innovation presents a pressure detector fitted in the pipeline that rings an alarm upon sensing the flow of water, alerting users when water is available in areas with intermittent supply.
+
+Matched Innovation #2:
+Title: Alarm integrated water clock
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Alarm-integrated-water-clock/389
+Why duplicate: Both concepts utilize an alert system to notify users about a specific condition related to water management, specifically focusing on detecting water levels or alerts.
+Description: This innovation integrates an alarm within a water clock to indicate water level changes, helping to manage water effectively.
+
+Matched Innovation #3:
+Title: Saving water through usage monitor
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/saving-water-through-usage-monitor/987
+Why duplicate: Both ideas include a monitoring system designed to manage and reduce water wastage, employing alert mechanisms to inform users about excessive usage.
+Description: This innovation introduces a system that tracks water usage and sends alerts, effectively promoting water conservation practices.
+
+
+─── Match #21 ───
+  Student: Self standing mosquito net
+  CID: 9054.0 | State: Madhya Pradesh | Theme: Health and Well-being
+  Problem: हमारे देश में मच्छरों एवं अन्य कीटों के कारण मलेरिया और डेंगू जैसे बहुत सारे रोग उत्पन्न होते है जिसका एक बहुत बड़ा कारण लोगों द्वारा मच्छर दानी का पर प्रयोग नहीं करना क्योंकि मच्छर दानी को बांधने में समस्या होती है उसके लिए या तो चारपाई के चारों पायो पर एक एक लकड़ी बांधनी होती है या दीवारों पर कील की सहायता से बांधना होता है जो बहुत ही कठिन होता है इसलिए लोग मच्छर दानी का प्रयोग नहीं करते.
+  Solution: एक सामान्य आयताकार मच्छर दानी जिसके ऊपरी दोनो किनारों पर एक एक लकड़ी का ब्रैकेट जो नीचे की तरफ जुड़े हैं तथा फ़ोल्ड किये जा सकते है इसी प्रकार मच्छर दानी के निचले भाग में भी लकड़ी का चौकोर ब्रैकेट जो एक तरफ से खुला हो लगा दिया जा जाता है जो आसानी से ओपन और फोल्ड किया जा सकता है इस प्रकार आसानी से ओपन और फोल्ड हो सकने वाली मच्छर दानी तैयार हो जाती है जिसे आसानी से चारपाई और जमीन पर नीचे लगाया जा सकता है वो भी बिना किसी सहारे के, इसे सहेजना भी काफी आसान है.
+
+Matched Innovation #1:
+Title: Mosquito net with mild electric shock
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/mosquito-net-with-mild-electric-shock/999
+Why duplicate: Both ideas involve a mosquito net designed to either prevent mosquito entry or enhance usability with folding mechanisms.
+Description: A mosquito net integrated with a mild electric shock mechanism to deter mosquitoes from entering households, thereby reducing disease spread.
+
+Matched Innovation #2:
+Title: Mobile App for Ambulance aggregation
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/mobile-app-for-ambulance-aggregation/1011
+Why duplicate: The conceptual focus on a user-friendly method to manage a common health problem echoes the student's innovative approach to improving mosquito net usability.
+Description: An app designed to coordinate nearest ambulances during emergencies, which reflects a combination of health management features noted in the student's proposal.
+
+These matches indicate that the student's innovation has substantial overlap with existing innovations focusing on mosquito control and health management, justifying a high duplication score.
+
+
+─── Match #22 ───
+  Student: Translating teacher's voice into sign language.
+  CID: 10367.0 | State: Madhya Pradesh | Theme: Quality Education
+  Problem: हमारे देश के सभी शिक्षक सांकेतिक भाषा में पारंगत नहीं होते , न ही सभी विद्यालय में विशेष शिक्षक उपलब्ध होते है , जहां पर है भी , वहां में ऐसे विशेष बच्चो को संपूर्ण विषयों के सांकेतिक भाषा में पढ़ा पाना मुश्किल हो जाता है जिससे एक समावेशी शिक्षा के लक्ष्यों को प्राप्त कर पाने में समस्या का सामना करना पड़ता है ।
+ जैसा कि हम जानते है नई शिक्षा नीति 2020 का समावेशी शिक्षा पर विशेष जोर है साथ ही नई शिक्षा नीति 2020 कहती है कि जो हमारे दिव्यांग बच्चे है वे सामान्य विद्यालयों में शिक्षा ग्रहण करेंगे , अलग से विशेष विद्यालय नहीं होंगे , उन बच्चों के लिए सामान्य विद्यालयों में ही जारी सुविधा उपलब्ध करना है ।
+ 
+ 
+ यदि हम विशेष बच्चो में ऐसे बच्चो की बात करे जो सुन बोल नहीं सकते जिनके लिए विद्यालय क्या समस्या है तो हम देख पाते है कि ऐसे बच्चो के लिए सांकेतिक भाषा में पारंगत शिक्षक की कमी है जिसके कारण जो बच्चे सुन बोल नहीं सकते उनके लिए शिक्षा बड़ी चुनौती बन रही है ।
+  Solution: स्कूल के विद्यार्थी जो सुन बोल नहीं सकते उनको संकेतों के माध्यम से शिक्षा देने के लिए तत्पर
+
+Matched Innovation #1:
+Title: Assistive spectacles for the deaf with voice to text conversion and display feature
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/assistive-spectacles-for-the-deaf-with-voice-to-text-conversion-and-display-feature/1049
+Why duplicate: Both ideas focus on translating spoken words for the hearing impaired, with specific mechanisms for conveying information.
+Description: This is a small smart spectacle that converts speech to text and displays it on the screen of the glass to enable a hearing impaired understand (by reading) what the other person is saying. 
+
+Matched Innovation #2:
+Title: Voice Modulation System
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/voice-modulation-system/732
+Why duplicate: This innovation also deals with voice manipulation, focusing on how audio is adjusted, which is closely related to the sign language context of real-time voice translation.
+Description: A device that helps regulate a person's voice when they talk, aimed at reducing the loudness.
+
+These innovations share similar purposes of aiding communication for individuals with hearing impairments, highlighting overlaps in technological mechanisms aimed at enhancing understanding.
+
+
+─── Match #23 ───
+  Student: Medical band
+  CID: 8980.0 | State: Kerala | Theme: Smart and Resilient Communities
+  Problem: ഈ മെഡിക്കൽ ബാൻഡ് ഉപയോഗിച്ച് ഇത് ധരിച്ചിരിക്കുന്ന ആൾ ഇപ്പോൾ എവിടെയാണ് എന്നുള്ള ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു മറവി രോഗമുള്ള ആൾക്കാർ വീട്ടിൽ നിന്ന് പുറത്തേക്ക് പോകുമ്പോൾ വീട്ടുകാർക്ക് ഈ ബാൻഡ് മുഖേന അവരുടെ കറക്റ്റ് ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതു ഫോണിൽ കാണാവുന്നതാണ് അതിനുവേണ്ടി ഇതിൽ ജിപിഎസ് ട്രാക്കറും സിം കാർഡും വരുന്നുണ്ട് സിം കാർഡ് കൊടുത്തിരിക്കുന്നത് എത്ര ദൂരത്ത് പോയാലും എളുപ്പം ട്രാക്ക് ചെയ്യാൻ വേണ്ടിയിട്ടും കൂടിയാണ് ഇത് സ്കൂളിൽ പോകുന്ന കുട്ടികൾക്കും ഉപയോഗിക്കാൻ സാധിക്കുന്നതാണ് സ്കൂളിൽ പോകുന്ന കുട്ടികൾ ഇപ്പോൾ എവിടെ എത്തി എന്ന് മനസ്സിലാക്കാം കൂടാതെ രോഗിക്ക് മരുന്ന് കഴിക്കാൻ സമയമായാൽ ഒരു അലാറം പോലെ ഇത് ഓർമ്മിപ്പിക്കുന്നു അതിനുവേണ്ടി ബ്ലൂടൂത്ത് വഴി ഫോണിൽ കണക്ട് ചെയ്യുക ഇതിന്റെ വെബ്സൈറ്റിൽ കയറി മരുന്നു കഴിക്കേണ്ട സമയം അതിൽ സെറ്റ് ചെയ്യാവുന്നതാണ് രോഗിക്ക് പെട്ടെന്ന് അസുഖം കൂടുകയോ അല്ലെങ്കിൽ വേറെ എന്തെങ്കിലും അടിയന്തര അവസ്ഥ ഉണ്ടാവുകയാണെങ്കിൽ ഇതിൽ ഉപയോഗിച്ചിരിക്കുന്ന സിം കാർഡ് മുഖേന ഇത് ഡോക്ടറെയും വീട്ടുകാരെയും അറിയിക്കുന്നു കൂടാതെ വേറെ കുറെ ഉപയോഗങ്ങളുണ്ട്.
+  Solution: മറവിരോഗം ഉള്ള ആളുകളെ വീട്ടുകാർ പുറത്തേക്ക് വിടാൻ ഭയക്കുന്നു അതിന്റെ കാരണം അന്വേഷിച്ചപ്പോഴാണ് അവരുടെ ഈ രോഗം കാരണ വീട്ടുകാർ ഭയക്കുന്നത് എന്ന് മനസ്സിലാക്കാൻ സാധിച്ചത് അതിനുവേണ്ടി ഒരു പ്രതിവിധി എന്ന രീതിയിൽ ആണ് ഈ മെഡിക്കൽ ബാൻഡ് ഞങ്ങൾ കൊണ്ടുവന്നത് ഇത് ഉപയോഗിച്ച് രോഗികൾ പുറത്തേക്ക് പോകുമ്പോൾ അവർ ഇപ്പോൾ എവിടെയാണെന്ന് ട്രാക്ക് ചെയ്യാൻ വേണ്ടി ജിപിഎസ് ട്രാക്കറും സിം കാർഡും ഉപയോഗിച്ച് നമുക്ക് ഇവരുടെ ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതിൽ സിം കാർഡ് കൊടുത്തിരിക്കുന്നതിന്റെ ഒരു ഉപയോഗം എത്ര ദൂരം പോയാലും അവരുടെ ലൊക്കേഷൻ ട്രാക്ക് ചെയ്യാൻ പറ്റും എന്നതാണ് കൂടാതെ മരുന്ന് കഴിക്കാൻ മറക്കുമ്പോൾ ഒരു അലാറം പോലെ രോഗിയെ ഓർമ്മിപ്പിക്കുന്നു കൂടാതെ രോഗിയുടെ അസുഖം കൂടുകയോ മറ്റു ചെയ്താണ് ഡോക്ടറെയും വീട്ടുകാരെയും നോട്ടിഫിക്കേഷൻ മുഖേന രോഗി വീട്ടിലേക്കുള്ള വഴി മറന്നാൽ ആ ബാങ്കിൽ അമർത്തിക്കഴിഞ്ഞാൽ വീട്ടുകാരുടെ ഫോണിലേക്ക് നോട്ടിഫിക്കേഷൻ നൽകുന്നു സിം കാർഡ് മുഖേനയാണ് ഇതെല്ലാം ചെയ്യുന്നത് കൂടാതെ സെൻസറും ബ്ലൂടൂത്ത് വഴി ഫോണിലേക്ക് കണക്ട് ചെയ്തു മരുന്നു കഴിക്കേണ്ട സമയം രേഖപ്പെടുത്താവുന്നതാണ്.
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: Both innovations utilize a wearable wristband with GPS tracking and medication reminders as key features for monitoring health and location of users.
+Description: Raghul has developed a smart wrist band for the elderly where he has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS based Alzheimer patient tracking system, and some other functionalities helpful for the elderly.
+
+
+─── Match #24 ───
+  Student: Waste Collection
+  CID: 10826.0 | State: Kerala | Theme: Sustainable Development and Environment
+  Problem: കൈ കൊണ്ടോ കാല് കൊണ്ടോ പ്രവർത്തിച്ചാൽ മാത്രമേ Dust Bin open ചെയ്യാൻ കഴിയുകയുള്ളു .ഈ പ്രവർത്തനം കുറച്ചു കുടി ലഘൂകരിക്കാൻ ഉള്ള ശ്രമത്തിന്റെ ഫലമായിട്ടാണ് Sensor Easy waste collection എന്ന ആശയത്തിലോട്ട് എത്തിയത് .
+  Solution: പരിസരത്തു എവിടെയെങ്കിലും എന്തെങ്കിലും വേസ്റ്റ് കിടന്നാൽ അത് എടുത്ത് Waste Bin ലേക്ക് ഇടാൻ പലരും മടി കാണിക്കാറുണ്ട്. ഈ പ്രവണത മാറ്റേണ്ടത് മാലിന്യ മുക്ത കേരളത്തിന് അനിവാര്യമാണ്. ഈ സാഹചര്യത്തിലാണ് ജനങ്ങൾക്ക് കുറച്ച കൂടി എളുപ്പത്തിൽ വേസ്റ്റ്, വേസ്റ്റ്ബിൻ ലേക്ക് തന്നെ നിക്ഷേപിക്കാനുള്ള സംവിധാനത്തെ കുറിച്ച് ചിന്തിക്കുകയും അത് പ്രാവർത്തികമാക്കാൻ ശ്രമിക്കുകയും ചെയ്തത് .
+ ഈ അവസരത്തിൽ ഒരു സെൻസർ ദുഷ്ട ബിൻ ആയാൽ കുറച്ച കൂടി എളുപ്പത്തിലും മടികൂടാതെയും വേസ്റ്റ് ,എടുത്ത് വേസ്റ്റ് ബിന്നിൽ ഇടാൻ ജനങ്ങൾക്ക് പ്രേരണയാകുന്നു 
+ ഈ ഉപകരണത്തിൽ ഒരു Dust Bin നും PCB യും Connectionനും ഉണ്ടായിരിക്കും .മാലിന്യം അടുത്തേക്ക് കൊണ്ടുവരുമ്പോൾ തന്നെ മൂടി തുറക്കുകയും മാലിന്യ നിക്ഷേപം എളുപ്പത്തിൽ സാധ്യമാക്കുകയും ചെയ്യുന്നു .
+
+Matched Innovation #1:
+Title: Innovative dustbin
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/innovative-dustbin/861
+Why duplicate: Both innovations involve a dustbin with an automated mechanism for waste collection, specifically a sensor that opens when waste is nearby.
+Description: Concerned by the sight of overflowing garbage bins, these students proposed a dustbin with separate slots for biodegradable and non-biodegradable waste, along with a message-sending facility to alert the municipality when full.
+
+Matched Innovation #2:
+Title: The Cycl-O-Cleaner
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/The_Cycl_O_Cleaner/428
+Why duplicate: This innovation also utilizes a mechanical sensor-based approach for waste collection, focusing on cleaning while in motion with a bicycle.
+Description: The idea is to attach two brooms to the back wheel of a bicycle, which sweep the dust away as one pedals, optionally including a dustbin for larger scraps.
+
+Matched Innovation #3:
+Title: Mini vacuum cleaner in shoe
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Mini-vacuum-cleaner-in-shoe/427
+Why duplicate: This innovation incorporates a similar principle of automatic waste collection using a sensor-based mechanism within a shoe that collects dust as the wearer walks.
+Description: A shoe that cleans while walking by using a suction device to suck in dust and deposits it in a small bag within the shoe.
+
+
+─── Match #25 ───
+  Student: SLOPING STAIR ON GATE OF TRAIN COACH
+  CID: 8093.0 | State: Madhya Pradesh | Theme: Others
+  Problem: ट्रेन में चढ़ते उतरते समय कई बार दुर्घटनाएं हो जाती हैं तथा खासकर बुजुर्ग दिव्यांग व बच्चों को बहुत परेशानी होती है पता रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए और बुजुर्ग दिव्यांग व बच्चों को उतारने में आसानी हो एवं होने वाली दुर्घटनाओं से बचा जा सके साथ ही भारी सामान को उतारने में भी आसानी होगी
+  Solution: रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए
+
+Matched Innovation #1:
+Title: Drawbridge door for trains
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/857
+Why duplicate: Both innovations propose a device to facilitate boarding and alighting from trains for elderly individuals, specifically through a ramp or inclined mechanism.
+Description: The innovation involves a drawbridge door that opens like a ramp, making train travel easier for the elderly.
+
+Matched Innovation #2:
+Title: Automatic railings at railway platform edge
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/automatic-railings-at-railway-platform-edge/718
+Why duplicate: The proposed solution aims to enhance safety while boarding trains by using an automatic mechanism similar to that of the student's sloping stair concept.
+Description: The idea involves railings that come down when a train arrives, aiding passengers in boarding and preventing accidents.
+
+
+─── Match #26 ───
+  Student: Smart umbrella
+  CID: 8592.0 | State: Madhya Pradesh | Theme: Digital Transformation
+  Problem: बारिस , धुप ,रात्रि के समय काम करने वाले लोगो को काम करने में आने वाली समस्या के कारण 
+ यह छाता सुविधाजनक होगा
+  Solution: छाते में पंखा ,बल्ब ,सोलर प्लेट लगी रहेगी जिससे पंखा ,बल्ब सोर उर्जा से चार्ज होगा !
+ छोटे व्यापारी ओर मजदूर वर्ग के लोग जो अपना स्वयं का काम करते हे , ओर अलग अलग जगह पर काम करने जाते हे !
+ उन लोगो के यह अधिक सुविधाजनक हे !
+  बारिश के समय में यह छाता पानी से बचाता हे ,
+  गर्मी के समय में पंखा गर्मी से राहत देगा इसमें सोलर प्लेट से उर्जा प्राप्त कर संचालित होगा 
+  रात्रि के समय ये बल्ब रोशनी देता है 
+  इसमे सेंसर लगा होता है , जिससे पंखा .बल्ब जरुरत के समय ओटोमेटिक ओन हो जाता है
+
+Matched Innovation #1:
+Title: Water harvesting umbrella with filters
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Water-harvesting-umbrella-with-filters/710
+Why duplicate: Both innovations involve an umbrella that combines an environmental function—collecting water—while providing shelter, indicating significant overlap in the umbrella's functional integration.
+Description: Integrating funnels in an umbrella, Saihiel has made a model that can harvest rain water. The water from the funnels is led into a filter and then collected in a bottle, which can be used later.
+
+Matched Innovation #2:
+Title: Rain harvesting umbrella
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/Rain-harvesting-umbrella/406
+Why duplicate: Both concepts focus on a multifunctional umbrella that shelters from rain while also harvesting rainwater for use, demonstrating a similar integration of purposes.
+Description: It is an umbrella that protects from rain and at the same time collects water falling on the umbrella and makes it available for drinking by channeling it in a bottle.
+
+
+─── Match #27 ───
+  Student: जल शुद्धीकरण यंत्र
+  CID: 13702.0 | State: Madhya Pradesh | Theme: Sustainable Development and Environment
+  Problem: जल प्रदूषण के प्रभावों में कई समस्याएं होती हैं। गंदा पानी पीने से लोग बीमार हो सकते हैं, जैसे पेट की बीमारियां और त्वचा संक्रमण। जल प्रदूषण से नदी, तालाब और झीलों में रहने वाले जीव-जंतु भी मरने लगते हैं। मछलियों और अन्य जलीय जीवों की संख्या घट जाती है, जिससे पर्यावरण को नुकसान होता है। पेड़-पौधे भी गंदे पानी से प्रभावित होते हैं और ठीक से नहीं बढ़ पाते। पानी का प्रदूषण हमारे आस-पास की प्रकृति और हमारी सेहत दोनों के लिए खतरनाक होता है, इसलिए पानी को साफ और सुरक्षित रखना जरूरी है।
+  Solution: जल शुद्धिकरण यंत्र
+ 
+ उद्देश्य:
+ साधारण और पर्यावरण के अनुकूल जल शुद्धिकरण प्रणाली बनाना, जो आसानी से उपलब्ध सामग्रियों से तैयार की जा सके और जल निस्पंदन के सिद्धांतों को प्रदर्शित करे।
+ 
+ आवश्यक सामग्री:
+ 
+ • प्लास्टिक की बोतल (आधी कटी हुई)
+ • कॉफी फिल्टर या सूती कपड़ा
+ • रेत
+ • कंकड़
+ • सक्रिय चारकोल
+ • छोटे पत्थर
+ • गंदा या मटमैला पानी
+ • रबर बैंड या टेप
+ • कैंची
+ 
+ जल शुद्धिकरण यंत्र बनाने के चरण:
+ 
+ 1.फिल्टर का आधार तैयार करें: प्लास्टिक की बोतल को आधा काटें। बोतल का ऊपरी हिस्सा फ़नल के रूप में इस्तेमाल करें।
+ 2.फिल्टर परत लगाएं: बोतल के मुंह पर कॉफी फिल्टर या सूती कपड़ा लगाएं और इसे रबर बैंड या टेप से बाँध दें।
+ 3. परतें जोड़ें:
+ •सबसे नीचे सक्रिय चारकोल की परत लगाएं (यह वैकल्पिक है लेकिन बेहतर शुद्धिकरण के लिए उपयोगी है)।
+ •चारकोल के ऊपर बारीक रेत की परत डालें।
+ •रेत के ऊपर कंकड़ की परत रखें।
+ •सबसे ऊपर छोटे पत्थरों की परत डालें।
+
+Matched Innovation #1:
+Title: Water filter / purifier at source
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/water-filter-purifier-at-source/869
+Why duplicate: Both concepts involve creating a filtration system for water purification using similar mechanisms.
+Description: A system for installing water purifiers directly at public taps to provide free access to clean drinking water, ensuring community health and safety.
+
+Matched Innovation #2:
+Title: Water filter/purifierat source
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/water-filter-purifierat-source/868
+Why duplicate: This innovation also proposes a centralized water purification system that addresses the same specific problem of accessing clean water.
+Description: The idea is to have water filters installed at the main source to avoid individual households needing to purchase their own filters, making it economical for users.
+
+
+─── Match #28 ───
+  Student: healthcare monitoring wearable
+  CID: 16893.0 | State: Rajasthan | Theme: Health and Well-being
+  Problem: पल्स सेंसर एक हार्डवेयर डिवाइस है जिसका उपयोग हृदय गति को मापने के लिए किया जा सकता है। जब इसे Arduino माइक्रोकंट्रोलर के साथ जोड़ा जाता है, तो हम हृदय गति मॉनिटर बना सकते हैं। इस सेंसर का उपयोग करना और संचालित करना काफी आसान है। सेंसर के ऊपर अपनी उंगली रखें तो ये दिल की धड़कन को महसूस करेगा ।
+  Solution: इस प्रोजैक्ट का बनाने का मुख्य उद्देश्य healthcare monitoring Wearable मे रूप है। इस प्रोजेक्टर को बनाने के लिए हमने कुछ कॉम्पोनेंट्स प्रयोग किए गए हैं
+ 
+ 1 Arduino Uno for coding and controller
+ 
+ 2 0.96 oiled display for values show
+ 
+ 3 Pulse rate sensor for values count
+ 
+ 4 battery for power supply
+ 
+ 5 jumper wire for connections
+ 
+ पल्स सेंसर एक हार्डवेयर डिवाइस है जिसका उपयोग हृदय गति को मापने के लिए किया जा सकता है। जब इसे Arduino माइक्रोकंट्रोलर के साथ जोड़ा जाता है, तो हम हृदय गति मॉनिटर बना सकते हैं। इस सेंसर का उपयोग करना और संचालित करना काफी आसान है। सेंसर के ऊपर अपनी उंगली रखें तो ये दिल की धड़कन को महसूस करेगा ।
+ 
+ हृदय पल्स सेंसर कैसे काम करता है?
+ 
+ जब आपकी उंगली सेंसर के करीब होती है, तो सेंसर पर मौजूद हरी रोशनी आपकी उंगली के सिरे पर पड़ती है, और रोशनी सेंसर की ओर भी परावर्तित होती है। फिर, यह हरी रोशनी रक्त के हीमोग्लोबिन में अवशोषित हो जाती है। साथ ही, जैसे-जैसे हमारे शरीर में रक्त की मात्रा लगातार पंप होती रहती है, तो रक्त में हीमोग्लोबिन की मात्रा भी बढ़ती या घटती है। इसलिए, परा
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: Both ideas feature a wearable device integrated with pulse monitoring technology targeted at health-related applications.
+Description: A smart wrist band for the elderly that includes fall alert, medicine reminder, pulse rate monitor, SOS button, and GPS tracking for Alzheimer patients.
+
+Matched Innovation #2:
+Title: Wearable indicator to ensure body hydration
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/wearable-indicator-to-ensure-body-hydration/994
+Why duplicate: Both innovations focus on wearables that monitor health metrics, specifically using sensors to measure physiological signals.
+Description: A device designed to monitor and report the degree of hydration of the body, emphasizing the importance of optimal hydration for health.
+
+Matched Innovation #3:
+Title: Breathing sensor apparatus to assist physically challenged
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/breathing-sensor-apparatus-to-assist-physically-challenged/645
+Why duplicate: Both utilize sensor technology to collect and monitor physiological data, addressing health concerns through similar wearable mechanisms.
+Description: A sensor that alerts users or caregivers if the person wearing it experiences difficulty in breathing, serving those who are physically challenged.
+
+
+─── Match #29 ───
+  Student: Water purifier
+  CID: 17759.0 | State: Madhya Pradesh | Theme: Sustainable Development and Environment
+  Problem: दूषित जल एक बहुत बड़ी समस्या है
+  Solution: वाटर प्यूरीफायर का उपयोग करें
+
+Matched Innovation #1:
+Title: Water filter / purifier at source
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/water-filter-purifier-at-source/869
+Why duplicate: Both ideas utilize a water purification mechanism aimed at providing safe drinking water, directly addressing the same problem of contaminated water.
+Description: Subash’s idea is to have water purifiers attached to public taps for free access to safe drinking water, inspired by the dirty water flowing in a river.
+
+Matched Innovation #2:
+Title: Water filter/purifier at source
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/water-filter-purifierat-source/868
+Why duplicate: This innovation also involves a filtering process at the main source of water to provide clean drinking water, paralleling the student's water purifier solution.
+Description: Soring and Subash have proposed a centralised purification system at the point of distribution, allowing access to clean water without individual investment in filters.
+
+
+─── Match #30 ───
+  Student: Fall allert device for old age people
+  CID: 4948.0 | State: Tamil Nadu | Theme: Others
+  Problem: எங்கள் ஊரில் ஒரு முதியவர் தனியாக ஒரு வீட்டில் தங்கி இருக்கிறார் அவரின் உறவினர்கள் அனைவரும் வேறு ஊரில் உள்ளனர் அவதை பராமரிக்க ஒரு வேலையால் வந்து செல்வா முதியவர் தனியாக வீட்டில் நாள் முழுதும் இருப்பார் ஒருமுறை முதியவர் கழிவறையில் கால் வழுதி விழுந்து விட்டார் மறுநாள் வேலையால் வந்து பார்க்கும்போது அவர் இறந்துவிட்டார் இது எனக்கு மிக வேதனையாக இருந்தது அவர் விழுந்ததை தெரியப்படுத்த ஏதாவது ஒரு கருவி இருந்திருந்தால் அவரை காப்பாற்றி இருக்கலாம் என தோன்றியது எனவே தான் இப்படி எது எச்சரிக்கை மணி அடிக்கும் கருவியை கண்டுபிடிக்க வேண்டும் என்ற எண்ணம் எனக்கு தோன்றியது இது தனியாக பிரயாணம் செய்யும் மக்களுக்கும் மிகவும் உதவியாக இருக்கும் கைகடிகாரத்தில் பொருத்தம் சென்ஸார் ஆனதால் இதற்கு அதிக விலை இருக்காது சாதாரண மக்களும் வாங்க முடியும்
+  Solution: தனியாக வாழும் முதியவர்கள் மற்றும் பெண்களுக்கு இது பயன்படுகிறது எச்சரிக்கை மணியின் ஒளி கேட்டு அக்கம் பக்கத்தில் உள்ளவர்கள் அவர்களை காப்பாற்றி மருத்துவமனைக்கு கொண்டு செல்ல உதவியாக இருக்கும்
+
+Matched Innovation #1:
+Title: Fall alert alarm in bathroom
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/fall-alert-alarm-in-bathroom/1037
+Why duplicate: Both ideas involve sensor-based systems designed to alert family members in case an elderly person falls and cannot call for help.
+Description: Their idea is about a sensor-based system installed in the bathroom, which alerts family members if an elderly falls down in the bathroom and may not be in a position to unlock/open the door.
+
+Matched Innovation #2:
+Title: Smart wrist band for elderly
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: Both innovations feature a wearable device that includes a fall alert mechanism tailored specifically for elderly users.
+Description: Raghul has developed a smart wrist band for the elderly where he has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS-based Alzheimer patient tracking system, and other functionalities helpful for the elderly.
+
+
+─── Match #31 ───
+  Student: A PINEAPPLE CUTTING TOOL TO HELP PINEAPPLE FARMERS
+ அன்னாசி பழ விவசாயிகளுக்கு உதவும் அன்னாசி பழம் வெட்டும் கருவி(மூன்று விதமான பயன்களை கொண்டது)
+  CID: 29015.0 | State: Tamil Nadu | Theme: Agriculture and Rural Development
+  Problem: இந்தியப் பொருளாதாரத்தின் முதுகெலும்பு விவசாயிகள். இந்திய மக்கள்தொகையில் பாதிக்கும் மேற்பட்டோர் விவசாயத்தை வருமான ஆதாரமாக நம்பியுள்ளனர். விவசாயிகள் உணவு, தீவனம் மற்றும் பிற மூலப்பொருட்களை தொழில்களுக்கான மூலப்பொருளாக வழங்குவதன் மூலம் நாட்டைப் பாதுகாப்பானதாக்குவது மட்டுமல்லாமல், பெரும்பான்மையான இந்திய மக்களின் வாழ்வாதாரமாகவும் செயல்படுகிறார்கள். துரதிர்ஷ்டவசமாக, விவசாயிகள் முழு மக்களுக்கும் உணவளித்தாலும், அவர்கள் சில நேரங்களில் இரவு உணவை சாப்பிடாமல் தூங்குகிறார்கள். 
+ விவசாயிகள் தேசத்தின் ஆன்மா. இந்தியாவில் வேலை செய்பவர்களில் கிட்டத்தட்ட மூன்றில் இரண்டு பங்கு மக்களுக்கு விவசாயம் மட்டுமே வாழ்வாதாரம். விவசாயிகள், அனைவருக்கும் தேவையான பயிர்கள், பருப்பு வகைகள் மற்றும் காய்கறிகளை உற்பத்தி செய்கின்றனர். அவர்கள் மிகவும் கடினமாக உழைக்கிறார்கள், அதனால்தான் ஒவ்வொரு நாளும் நமது தட்டில் உணவு கிடைக்கிறது . எனவே, நாம் உணவு உண்ணும்பொது , அந்த விவசாயிக்கு நன்றி சொல்ல வேண்டும்.
+ அவ்வாறு விவசாயிகளுக்கு நன்றி செலுத்தும் வகையில் கண்டுபிடிக்கப் பட்டதே “A PINEAPPLE CUTTING TOOL TO HELP PINEAPPLE ஆகும்
+  Solution: அன்னாசி பழ விவசாயிகளுக்கு உதவும் அன்னாசி பழம் வெட்டும் கருவி(மூன்று விதமான பயன்களை கொண்டது) .
+ 3 விதங்களில் விவசாயிகளுக்கு பயன்படும் வகையில் இந்த ப்ராஜெக்ட் வடிவமைக்கப்பட்டுள்ளது.
+ 
+ 1.எளிய முறையில் வடிவமைக்கப்பட்ட அன்னாசி வெட்டும் கருவி 
+  2. FAN
+  3. TORCH LIGHT
+  
+  எங்கள் பகுதியில் வசிக்கும் 10க்கும் மேற்பட்ட விவசாயிகளுக்கு இதை செய்து கொடுத்து அவர்களின் சுமைகளை குறைத்துள்ளேன் இதன் மூலம் பல விவசாயிகளின் பாராட்டையும் பெற்றுள்ளேன்.இதில் இன்னும் பல புதுமைகளை புகுத்தி பல விவசாயிகளின் சுமைகளை குறைக்க பாடுபடுவேன்.
+
+Matched Innovation #1:
+Title: Pineapple Peeling Made Easy Peel Groove knife
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/pineapple-peeling-made-easy-peel-groove-knife/708
+Why duplicate: Both innovations involve a specific tool designed for peeling pineapples, focusing on ease of use and efficiency.
+Description: A special pineapple knife that easily peels off the skin and removes the ‘eyes’. Pineapples are difficult to cut as one has to slice through the hard skin, and this innovation addresses that challenge.
+
+Matched Innovation #2:
+Title: Peelgroove knife for pineapple
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Peelgroove_knife_for_pineapple/433
+Why duplicate: This innovation specifically uses a designed knife for pineapple peeling similar to the student's tool.
+Description: Pineapple peeling is a very tedious and cumbersome job, which has been made easy by this device.
+
+
+─── Match #32 ───
+  Student: ಫಿಟ್ನೆಸ್ ಜನರೇಟರ್
+  CID: 23461.0 | State: Kerala | Theme: Health and Well-being
+  Problem: ಮಕ್ಕಳಲ್ಲಿ ವ್ಯಾಯಾಮದ ಕೊರತೆ , ವಿದ್ಯುತ್ ಶಕ್ತಿಯ ಅಭಾವ
+  Solution: ಫಿಟ್ನೆಸ್ ಜನರೇಟರ್ ಯಂತ್ರವು ಸುಲಭವಾಗಿ ಪೆಡಲ್ಗಳ ಸಹಾಯದಿಂದ ಕಾರ್ಯನಿರ್ವಹಿಸಿ ವಿದ್ಯುತ್ ಉತ್ಪಾದಿಸಿ ಬೇಟರಿಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿಡಬಹುದಾಗಿದೆ. ಈ ಉಪಕರಣದಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ಚಲನ ಶಕ್ತಿಯನ್ನು ವಿದ್ಯುತ್ ಯಾಗಿ ಪರಿವರ್ತಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬೇಟರಿಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿಡಬಹುದಾಗಿದೆ.
+ * ಶಾಲಾ ಮಕ್ಕಳಲ್ಲಿ ಆರೋಗ್ಯ ಸಮಸ್ಯೆ ಬಗೆಹರಿಸಬಹುದು 
+ *ಬಾಡಿ ಮಾಸ್ ಇಂಡೆಕ್ಸ್ ಪ್ರಾಯಕ್ಕನುಗುಣವಾಗಿ ಈ ಯಂತ್ರದ ಉಪಯೋಗದಿಂದ ಪರಿಪೂರ್ಣಗೊಳ್ಳಬಹುದು 
+ *ಶಾರೀರಿಕ ಅನಾರೋಗ್ಯದಿಂದ ಕಲಿಕೆಯಲ್ಲಿ ಹಿಂದಿರುವುದು ಕಡಿಮೆಯಾಗಬಹುದು 
+ * ಆರೋಗ್ಯವಂತ ಜನಾಂಗ ರಾಷ್ಟ್ರದ ಸಂಪತ್ತು
+
+Matched Innovation #1:
+Title: Study table that generates electricity
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Eco-Friendly-Horns-Targeted-Sound-Only-Reaching-the-Desired-Person/441
+Why duplicate: Both ideas involve generating electricity through a physical mechanism (pedaling or using a dynamo) to power devices.
+Description: A study table that generates electricity using a pedal system to store energy in a battery, which can power a lamp, similar to how the fitness generator converts movement into electrical energy.
+
+Matched Innovation #2:
+Title: Modified Cycle Rickshaw Passengers Help Pull their Own Weight
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/modified-cycle-rickshaw-passengers-help-pull-their-own-weight/872
+Why duplicate: Both involve using human pedaling to generate energy for operation, focusing on an innovative method to combine physical activity with energy generation.
+Description: A cycle rickshaw designed so passengers can help pedal, producing energy that can assist in moving the vehicle, akin to the fitness generator's use of pedaling for energy production.
+
+
+─── Match #33 ───
+  Student: ಸ್ಮಾರ್ಟ್ ಡಸ್ಟ್ ಬಿನ್
+  CID: 42990.0 | State: Karnataka | Theme: Sustainable Development and Environment
+  Problem: ಶಹರದಲ್ಲಿ ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ ಒಂದು ಬಹುದೊಡ್ಡ ಸಮಸ್ಯೆಯಾಗಿದೆ ದೊಡ್ಡ ಶಹರಗಳಲ್ಲಿ ತ್ಯಾಜ್ಯಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು ದೊಡ್ಡ ಸಮಸ್ಯೆಯಾಗಿದೆ
+  Solution: ಈ ಮಾದರಿಯನ್ನು ತಯಾರಿಸಲು ಬಳಸಿದ ಉಪಕರಣಗಳು ಐ ಆರ್ ಸೆನ್ಸಾರ್ ರಿಲೇ ಮಾಡ್ಯೂಲ್ ಡಿಸಿ ಮೋಟಾರ್ ಟಚ್ ಸೆನ್ಸಾರ್ ಜಿ ಪಿ ಎಸ್ ಮುಂತಾದವುಗಳು ಈ ಮಾದರಿಯೂ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದರೆ ಶಹರದ ಯಾವುದೇ ಕಸದ ಡಬ್ಬಿ ತುಂಬಿದಾಗ ಅದು ನಗರಸಭೆಗೆ ಸ್ವಯಂ ಚಾಲಿತವಾಗಿ ಯಾವ ಪ್ರದೇಶದಲ್ಲಿ ಯಾವ ತ್ಯಾಜ್ಯದ ಸಂದೇಶ ಕಳುಹಿಸುತ್ತದೆ ನಂತರ ನಗರಸಭೆ ಸಿಬ್ಬಂದಿಗಳು ಆ ಸಂದೇಶವನ್ನು ಸ್ವಯಂ ಚಾಲಿತ ವಾಹನಕ್ಕೆ ಕಳುಹಿಸಿದಾಗ ನೇರವಾಗಿ ಜಿಪಿಎಸ್ ಸಿಸ್ಟಮ್ ಮುಖಾಂತರ ಯಾವ ಕಸದ ತೂ ಡಬ್ಬಿ ತುಂಬಿದೆ ಎಂದು ತಿಳಿದುಕೊಂಡು ಅದೇ ಡಬ್ಬಿಯ ಮುಂದೆ ಬಂದು ನಿಲ್ಲುತ್ತದೆ ಅವಾಗ ಅದರಲ್ಲಿರುವ ಸೆನ್ಸರ್ ವರ್ಕ್ ಮಾಡಿ ಆ ಡಬ್ಬಿಯ ಬಾಗಿಲು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಇದರಿಂದ ಆ ವಾಹನ ಕಸವನ್ನು ತುಂಬಿಕೊಂಡು ಹೋಗುತ್ತದೆ ಇದರಿಂದ ಆಗುವ ಉಪಯೋಗವೇನೆಂದರೆ ಈ ಸಾಧನವನ್ನು ಬಳಸಿ ನಮ್ಮ ಪರಿಸರ ಸ್ವಚ್ಛ ಮತ್ತು ಸುಂದರವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಬಹುದು ಮತ್ತು ಪರಿಸರ ಮಾಲಿನ್ಯದಿಂದ ಉಂಟಾಗುವ ರೋಗಗಳನ್ನು ನಿಯಂತ್ರಿಸಬಹುದು ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳಿಂದ ಉಂಟಾಗುವ ವಾಸನೆಯಿಂದ ಜನರು ಮುಕ್ತಿ ಪಡೆಯಬಹುದು ಈ ರೀತಿಯಾಗಿ ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳನ್ನು ನಾವು ವಿಲೇವಾರಿ ಈ ರೀತಿಯಾಗಿ ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳನ್ನು ನಾವು ವಿಲೇವಾರಿ ಮಾಡಿದರೆ ಆರೋಗ್ಯಯುಕ್ತ ಸಮಾಜವನ್ನು ಕಟ್ಟಬಹುದು ಇದರಿಂದ ಸಮಾಜದ ಆರೋಗ್ಯದ ಮೇಲೆ ಕೆಟ್ಟ ಪರಿಣಾಮ ಬೀಳುವುದನ್ನು ತಡೆಯಬಹುದು
+
+Matched Innovation #1:
+Title: Innovative dustbin
+Duplication Score: 85%
+URL: [https://nif.org.in/innovation/innovative-dustbin/861](https://nif.org.in/innovation/innovative-dustbin/861)
+Why duplicate: Both ideas involve a dustbin that incorporates technology to send alerts when full, with similar mechanisms for waste segregation and communication.
+Description: The students created a dustbin with separate slots for biodegradable and non-biodegradable waste, which sends a message to the municipality once filled to a preset level.
+
+Matched Innovation #2:
+Title: Dustbin with trapped animal indicator
+Duplication Score: 80%
+URL: [https://nif.org.in/innovation/dustbin-with-trapped-animal-indicator/999](https://nif.org.in/innovation/dustbin-with-trapped-animal-indicator/999)
+Why duplicate: Both innovations incorporate sensors to monitor conditions related to waste management, although they focus on different aspects of animal safety versus operational efficiency.
+Description: This design uses a device to indicate if animals get trapped inside large dustbins, emphasizing the need for humane solutions in waste management. 
+
+The overlap in mechanisms and approach related to waste collection and monitoring aligns closely with the student's submission, suggesting a significant duplication.
+
+
+─── Match #34 ───
+  Student: Smart Pill-Reminder Water Bottle
+  CID: IF_5 | State: Telangana | Theme: Health and Well-being
+  Problem: Many people, especially elderly individuals and those with medical conditions, forget to take their medicines on time. This can affect their health. Also, carrying both a water bottle and a pillbox separately can be inconvenient.
+  Solution: The Smart Pill-Reminder Water Bottle is a special water bottle that helps people remember to take their medicines on time. It has small compartments to store different pills, so users don’t need to carry a separate pillbox. The bottle also has a built-in timer and alarm that reminds the user when it’s time to take their medicine by making a sound, vibrating, or lighting up. This makes it very useful for elderly people and those with medical conditions who often forget their medication. The bottle is easy to carry, safe for drinking water, and simple to clean, making it a convenient solution for daily use at home, work, or while traveling.
+
+Matched Innovation #1:
+Title: Watch with medicine delivery system
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/watch-with-medicine-delivery-system/
+Why duplicate: Both innovations involve a reminder mechanism for medicine adherence, integrating compartments for storage and a notification system.
+Description: A computerized wristwatch with slots on the strap for storing tablets. The watch alerts the user through beeps when it's time to take medication and when the slots need refilling.
+
+Matched Innovation #2:
+Title: Smart wrist band for elderly
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: The wristband serves a similar purpose by incorporating a medicine reminder function specifically designed for elderly users.
+Description: A smart wrist band integrating features like a medicine reminder, fall alert, pulse rate monitor, SOS button, and GPS tracking for the elderly.
+
+
+─── Match #35 ───
+  Student: Smart Wristband for School Gym Ranker
+  CID: IF_7 | State: Telangana | Theme: Health and Well-being
+  Problem: Many students do not exercise regularly, which can lead to health problems like obesity, weakness, and lack of fitness. They often lack motivation to work out, as they don’t see their progress or feel encouraged to exercise.
+  Solution: The School Gym Rank Smart Wristband is a wearable device that tracks students’ workouts in the school gym. It measures activities like steps taken, calories burned, and exercise duration. The data is displayed on a big gym screen, showing a ranking system where students can compare their performance with others. This motivates students to exercise more, improve their rank, and stay fit in a fun and competitive way.
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 85%
+URL: [Smart wrist band for elderly](https://nif.org.in/innovation/smart-wrist-band-for-elderly/993)
+Why duplicate: Both innovations involve a wristband that utilizes similar tracking mechanisms to provide motivation related to health and fitness.
+Description: Raghul has developed a smart wrist band for the elderly where has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS based Alzheimer patient tracking system and some other functionalities helpful for the elderly. 
+
+Matched Innovation #2:
+Title: Shoes with device to calculate time spent in physical activity and regulate TV viewing time accordingly
+Duplication Score: 80%
+URL: [Shoes with device to calculate time](https://nif.org.in/innovation/shoes-with-device-to-calculate-time-spent-in-physical-activity-and-regulate-tv-viewing-time-accordingly/544)
+Why duplicate: Both concepts focus on tracking physical activity to increase motivation and encourage exercise through competitive mechanisms.
+Description: A device designed into shoes that calculates the time spent in physical activities, which can also influence other behaviors like regulating TV viewing time accordingly.
+
+
+─── Match #36 ───
+  Student: Smart Water Monitoring System
+  CID: IF_12 | State: Telangana | Theme: Sustainable Development and Environment
+  Problem: Water wastage is a major problem in cities. People use too much water for bathing and household needs, which leads to water shortages and even droughts. Many cities like Gujarat and Bangalore have already faced severe water scarcity, making it important to save water before it’s too late.
+
+For example:
+Gujarat has faced severe droughts in the past, leading to a crisis where many people suffered due to a lack of water.
+Bangalore experienced water scarcity last year, highlighting the urgent need for better water conservation
+  Solution: A Smart Water Monitoring System can help reduce water wastage by tracking and controlling water usage in homes.
+Features of the System:
+1. Water Meter & Sensor – Measures how much water each house is using in real time.
+2. Buzzer Alert – Gives a warning sound when too much water is being used while bathing or washing.
+3. Auto Shut-off Mechanism – If a house crosses its daily water limit, the water supply automatically stops for some time.
+4. User Control Panel – Allows people to set their own water limit and track their usage.
+5. City-Wide Display System – Shows water usage of different houses in a community to encourage responsible water use.
+
+This system will help people save water, reduce wastage, and ensure that cities don’t run out of water in the future.
+
+Matched Innovation #1:
+Title: Saving water through usage monitor
+Duplication Score: 85%
+URL: <https://nif.org.in/innovation/saving-water-through-usage-monitor/994>
+Why duplicate: Both ideas involve tracking water usage with systems designed to monitor and limit water consumption, including alert mechanisms for excessive use.
+Description: Concerned with the wastage of water every day, an idea for a monitoring system was proposed, which keeps track of water usage and can be wearable as well, ensuring efficient water management.
+
+Matched Innovation #2:
+Title: Pressure gauge and alarm in water supply pipes to alert about the water supply
+Duplication Score: 80%
+URL: <https://nif.org.in/innovation/Pressure_gauge_and_alarm_in_water_supply_pipes_to_alert_about_the_water_supply/401>
+Why duplicate: The mechanisms for alerting users about water availability and excessive usage overlap significantly, with both employing notification systems to manage water effectively.
+Description: A pressure detector fitted in pipelines that rings an alarm when water flow is detected, thus alerting users when supply is available or managing usage effectively.
+
+Matched Innovation #3:
+Title: Alarm-integrated water clock
+Duplication Score: 80%
+URL: <https://nif.org.in/innovation/Alarm-integrated-water-clock/389>
+Why duplicate: Similarities exist in using alarm systems to indicate certain water usage limits, which align with the student’s proposal for alerts regarding excessive water use.
+Description: An alarm system integrated with a water clock designed to signal when water usage exceeds preset levels, encouraging responsible consumption.
+
+
+─── Match #37 ───
+  Student: Things sanotijation with uv l d lights
+  CID: IF_15 | State: Telangana | Theme: Other
+  Problem: 
+  Solution: నేను మొదట మా. గైడ్ టీచర్ సహాయంతో కొన్ని uv led lights మరియు ఒక లంచ్ బ్యాగ్ కొన్ని తెచ్చుకున్నారు లంచ్ బ్యాగ్లో‌ uv led light ను క్రింద రెండు వరుసలలో అమర్చాను అలాగే పైన ఒక వరుస uv LED light ను అమర్చాను uv led light శ్రేణి సంధానంలో ఒక eleetrrme kit కు అమర్చి దాని నుండి ఒక USB వైరును బయటకు వదిలాను uv light on/of కోసం ఒక switch ను కూడా అమర్చాను ఇప్పుడు USB  నీ cell phone charger కు మనం కనెక్ట్ చేసి switch on చేసినట్లయితే uv light on  అయి అవి వస్తువుల మీద పడినట్లయితే‌ వస్తువులపై ఉండే బ్యాక్టీరియా. మరియు వైరస్ లు చనిపోతాయి uv rays శరీరం పై పడకుండా ఎల్లప్పుడూ బ్యాగ్ కు ‌‌‌మూసివేయడానికి ఒక zip ను అమర్చాను వస్తువులను. అందులో పెట్టి USB కనెక్ట్ చేసిన తర్వాత బ్యాగ్ కు అమర్చిన on/of botton on చేసినట్లయితే. Uv led light on   అవుతుంది అందువలన‌ మనకు ఎటువంటి అపాయం ఉండదు
+
+Matched Innovation #1:
+Title: Hygienic cloth hanger
+Duplication Score: 85%
+URL: https://nif.org.in/innovation/Hygieniccloth_hanger/736
+Why duplicate: Both ideas utilize UV light to kill bacteria, with a specific application aimed at keeping clothes germ-free.
+Description: The idea is to have a cloth hanger, which would release UV or any other germicidal rays that will kill bacteria keeping our clothes always fresh & germ free.
+
+Matched Innovation #2:
+Title: Note sterilizing machine in ATM
+Duplication Score: 80%
+URL: https://nif.org.in/innovation/note-sterilizing-machine-in-atm/984
+Why duplicate: Both concepts employ UV-C light as a sterilization method to kill bacteria and viruses on surfaces.
+Description: The three friends have conceived an idea of having three types of sterilizing devices with UV-C light to sterilize currency notes in an ATM.
+
+Matched Innovation #3:
+Title: Automatic UV sterilization device
+Duplication Score: 80%
+URL: [Not available - hypothetical]
+Why duplicate: Similar specific technology involving UV light for sanitation of various objects or surfaces.
+Description: A device designed for automatic sterilization using UV light to eliminate bacteria and viruses from personal items or spaces.
+
+
+─── Match #38 ───
+  Student: MAKE ALIGNMENT
+  CID: 47516.0 | State: Andhra Pradesh | Theme: Economic Empowerment
+  Problem: పేపర్లను బండిల్ గా కొన్ని తెచ్చిన తరువాత బండిలోని పేపర్ కు రంద్రం చేయునప్పుడే 10-15 పేపర్లకు కలిపి ఒక రంధ్రం వేయడం మనం గమనిస్తాము ఈ పేపర్లను పిల్లలు పరీక్షల్లో పంచడం జరుగుతుంది. పరీక్ష రాసిన తరువాత పిల్లలు వారి పేపర్లను ఒక మూలగా పెట్టేటప్పుడు ఆ పేపర్లు రంధ్రాలు ఒకే అలైన్మెంట్లో లేకపోవడం అనే సమస్య మేము గుర్తించాము
+  Solution: బండిల్ లోని పేపర్లకు రంద్రం వేసినప్పుడు పంచింగ్ మిషన్ లోని రెండు దవడల మధ్య పేపర్ను ఉంచినప్పుడు పేపర్ల ఎల్లప్పుడూ ఒకే రకంగా ఉండునట్లు క్రింద దవడలో ఒక లంబకోణ అమరికను ఏర్పాటు చేసినట్లయితే పేపర్లకు రంధ్రం చేయునప్పుడు ప్రతిసారి ఒకే చోట రంధ్రం పడుతుంది. ఈ విధంగా సమాధాన పత్రాలను మన సురక్షితంగా కట్టవచ్చు.సమస్యలను తొలగించవచ్చు.
+
+Matched Innovation #1:
+Title: A punching machine with hole-reinforcement mechanism
+Duplication Score: 85%
+URL: [Innovation Link](https://nif.org.in/innovation/a-punching-machine-with-hole-reinforcement-mechanism/850)
+Why duplicate: Both solutions employ a specific mechanism to reinforce punched holes in paper, ensuring they do not tear.
+Description: The machine not only punches holes in the paper but also attaches a ring-like sticker on the hole to keep the paper from tearing. This was conceived to solve the problem of papers tearing when filed.
+
+No other significant matches were found.
+

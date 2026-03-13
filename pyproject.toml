@@ -1,0 +1,14 @@
+[project]
+name = "inquilab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.5",
+    "google-genai>=1.66.0",
+    "numpy>=2.4.3",
+    "openai>=2.26.0",
+    "openpyxl>=3.1.5",
+    "python-dotenv>=1.2.2",
+]

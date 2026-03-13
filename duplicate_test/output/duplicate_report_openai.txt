@@ -1,0 +1,176 @@
+================================================================================
+DUPLICATE IDEA DETECTION REPORT (OpenAI Batch)
+Matches found: 10
+SHOWING MATCHES (75%+) only
+================================================================================
+
+─── Match #1 ───
+  Student: इस चश्मे का उद्देश्य दृष्टिहीन से पीड़ित लोगों की जिंदगी को सरल और सुगम बनाना है । यह चश्मा विशेष रूप से डिजाइन किया गया है , जो दृष्टिहीन को कुछ हद तक काम करने में मदद कर सकता है । इसमें तकनीकी विशेषताएं जैसी ध्वनि संकेत और सेंसर का उपयोग किया गया है जो उपयोगकर्ता को आस - पास की वस्तुओं और वातावरण की जानकारी प्रदान करते हैं ।
+  CID: 103191.0 | State: Chhattisgarh | Theme: Smart and Resilient Communities
+  Problem: दृष्टिहीन व्यक्तियों के लिए चश्मा का विकास एक महत्वपूर्ण तकनीकी कदम है । जिसमें अल्ट्रासोनिक सेंसर का उपयोग किया जा रहा है । यह चश्मा उन्हें अपने आस - पास की वस्तुओं का सही आकलन करने में मदद करता है खासकर उन परिस्थितियों में जहां दृष्टि की कमी होती है । अल्ट्रासोनिक सेंसर की मदद से यह चश्मा ध्वनि तरंगों का उपयोग करके वातावरण को समझता है और उपयोगकर्ता को रियल - टाइम से वस्तुओं की स्थिति और दूरी के बारे में सूचित करता है । अल्ट्रासोनिक सेंसर उच्च आवृत्ति वाली ध्वनि तरंगों का उपयोग करते हैं जब यह तरंगे किसी वस्तु से टकराती है तो वह वापस लौट आती है और सेंसर इसे मापता है यह जानकारी उपयोगकर्ता को विभिन्न प्रकार से दी जा सकती है जैसे वाइब्रेशन , ध्वनि संकेत या दोनों के संयोजन के माध्यम से ।
+  Solution: अंधे लोगों के लिए चश्मा बनाने में अल्ट्रासोनिक सेंसर का उपयोग एक उन्नत समाधान हो सकता है । यह चश्मा अल्ट्रासोनिक और इन्फ्रारेड तकनीकों का मिश्रण कर सकता है जिससे उपयोगकर्ता को आस - पास की वस्तुओं की जानकारी मिल सके । अल्ट्रासोनिक सेंसर से उपयोगकर्ता को आवाज या वाइब्रेशन के माध्यम से सूचित करती है । यह चश्मा अंधे लोगों के लिए बेहद फायदेमंद हो सकती है , क्योंकि इससे उन्हें आस - पास के अवरोधों जैसे दीवारों , स्टूल , टेबल्स या चलती गाड़ियों से अवगत कराता है । इसके अलावा यह उन्हें सड़कों पर चलने गंतव्य तक पहुंचाने और रास्ते में आने वाली बाधाओ से बचने में मदद करती है।
+
+Matched Innovation #1:
+Title: Intelligent sun glasses for blind
+Duplication Score: 90%
+URL: https://nif.org.in/innovation/intelligent-sun-glasses-for-blind/1010
+Why duplicate: Both describe smart glasses for blind users that detect nearby obstacles using echolocation/ultrasonic sensing and alert the wearer through vibration about obstacle distance.
+Description: Always curious about gadgets Anang first decided to develop an aid that assists blind people when a visually challenged lady asked him for direction. His innovation is a smart assisting aid that helps blind people navigate their surroundings. The goggle uses the principle of echolocation used by bats to detect and locate any obstacle in front of the wearer such as electric poles, sign boards, people etc. and alarms the wearer through vibration. The closer the user gets to an obstacle, the stronger the vibration becomes. Inspired by Dr. APJ Abdul Kalam who always encouraged young students to think innovatively and contribute to the field of science, Anang has a number of other science and technology based projects to his credit as well.
+
+
+─── Match #2 ───
+  Student: SMART TOILET FLUSH
+  CID: 1827.0 | State: Chhattisgarh | Theme: Others
+  Problem: मैं अभी एक हफ्ते के लिए मनाली टूर में फैमिली के साथ गया थाl इस टूर में हमारा आधे से ज्यादा सफर ट्रेन में हुआ, जिससे मैं ट्रेन में यह देखा कि सफर के दौरान हमारे रिजर्वेशन सीट के पास ही ट्रेन का टॉयलेट था जिसमें से गंदी बदबू आ रही थी जब मैं बाथरुम गया तब वहां देखा की टॉयलेट में बहुत ज्यादा गंदगी थी लोग टॉयलेट का उपयोग करके फ्लश(पानी का उपयोग ) किए बिना बाहर आ जाते थे जिसके कारण बदबू न केवल टॉयलेट में बल्कि पास की बोगी में भी होने लगा l
+  Solution: हमारी टीम ने इस समस्या को सुलझाने के लिए यहां एक आसान तरीका ढूंढा जिसमें हमने टॉयलेट के फ्लश को और टॉयलेट के दरवाजा को इस तरह से मैनेज किया की अगर व्यक्ति टॉयलेट को फ्लश किए बिना चला जाता है तो जैसे ही वह दरवाजा खोलेगा फ्लश ऑटोमेटिक ऑन हो जाएगा और फ्लश के कंप्लीट होने के कुछ सेंकड बाद दरवाजा वापस लॉक हो जाएगा l जिससे ट्रेन के सभी यात्रियों को टॉयलेट जाने में सुविधा होगी l
+
+Matched Innovation #1:
+Title: Lavatories with flush-door integrated system
+Duplication Score: 92%
+URL: https://nif.org.in/innovation/Lavatories-with-flush-door-integrated-system/386
+Why duplicate: Both ideas use the toilet door as the trigger linked to the flush so that opening/using the door causes automatic flushing/cleaning of the toilet after the user leaves.
+Description: A toilet fitting connected to a door by a spring mechanism, splashes water on the floor and in the toilette when a person opens the door. This way, toilets in railway bogies can be kept clean with minimal water wastage.
+
+
+─── Match #3 ───
+  Student: स्मार्ट गैस सिलेंडर
+  CID: 2428.0 | State: Rajasthan | Theme: Quality Education
+  Problem: हमारी समस्या यह है कि कई बार लोगों के घर में सिलेंडर खत्म हो जाता है तो और उस वक्त दूसरे घर से लाने में दिक्कत होती है इस विषय पर है।
+  Solution: इस समस्या का सुझाव हमने बहुत अच्छी तरीके से की है। हमारी टीम ने सिलेंडर के ऊपर एक मीटर लगाया है। उस मीटर से पता चलता रहे की सिलेंडर के अंदर कितनी गैस बाकी है इससे बहुत सारे घरों के अंदर मदद भी होगी मदद इसलिए होगी कि जब उनके के घर में सिलेंडर खत्म होने वाला होगा तो वह लोग पहले से ही एक सिलेंडर खरीद लेंगे।अतः यह हमारी समस्या का सुझाव है।
+
+Matched Innovation #1:
+Title: LPG Exhausting Indicator
+Duplication Score: 92%
+URL: https://nif.org.in/innovation/LPG-Exhausting-Indicator/413
+Why duplicate: Both ideas use the same mechanism: monitoring the gas cylinder’s remaining content by measuring/indicating how much gas is left so users know before the cylinder gets exhausted.
+Description: An electronic device that informs the user that the LPG in the gas cylinder is going to exhaust. When the weight of the cyclinder decreases beyond a certain fixed weight, the signal gets activated
+
+
+─── Match #4 ───
+  Student: women friendly web remover stick.
+  CID: 6709.0 | State: Telangana | Theme: Economic Empowerment
+  Problem: సాధారణంగా మనం చూసినట్లయితే మన ఇండ్లలో సీలింగ్లలో ఏర్పడే బల్లి పాతరను వెబ్ రిమూవర్ స్టిక్ తో తొలగించినప్పుడు ఆ బల్లి పాతర మన కళ్ళల్లో పడుతుంది. అలాగే చర్మం మీద పడి దురద లేస్తుంది. అంతేకాకుండా ఎక్కువ సమయం పాటు మనము తీయడానికి ప్రయత్నించినప్పుడు చేతులు కూడా నొప్పులు పెడతాయి.
+  Solution: women friendly web remover stick.
+  సాధారణంగా మనం చూసినట్లయితే మన ఇండ్లలో సీలింగ్లలో ఏర్పడే బల్లి పాతరను వెబ్ రిమూవర్ స్టిక్ తో తొలగించినప్పుడు ఆ బల్లి పాతర మన కళ్ళల్లో పడుతుంది. అలాగే చర్మం మీద పడి దురద లేస్తుంది. అంతేకాకుండా ఎక్కువ సమయం పాటు మనము తీయడానికి ప్రయత్నించినప్పుడు చేతులు కూడా నొప్పులు పెడతాయి. ఈ సమస్యకు పరిష్కారంగా మేము ఉమెన్ ఫ్రెండ్లీ వెబ్ రిమూవర్ స్టిక్ తయారు చేసాము. మోటార్ సహాయంతో వేబ్ రిమూవర్ తిరుగుతుంది ఇది తిరిగినప్పుడు పడే బల్లి పాతర అంతా మన మీద పడకుండా మధ్యలో ఒక అంబ్రెల్లా ఉంచడం జరిగింది. ఈ అంబ్రెల్లా బల్లి పాతరను కలెక్ట్ చేసుకుంటుంది అంటే మన మీద పడకుండా చూస్తుంది. దీని ఈజీగా తక్కువ ఖర్చుతో తయారు చేయవచ్చు సులభంగా వినియోగించవచ్చు.
+
+Matched Innovation #1:
+Title: Modified broom with dust collector for cleaning ceiling
+Duplication Score: 88%
+URL: https://nif.org.in/innovation/modified-broom-with-dust-collector-for-cleaning-ceiling/1119
+Why duplicate: Both use a ceiling-cleaning stick/broom with an inverted umbrella-shaped attachment placed below the cleaning head to collect falling cobwebs/dust so it does not fall on the user.
+Description: While cleaning the ceiling with a broom, the dust falls on the person cleaning and on the ground. The idea is to have a broom with an inverted umbrella shaped attachment for collecting dust so that dust doesn’t fall on the person or ground, and can be easily collected. Swadha’s interests include swimming, playing badminton, software coding, painting and reading and he wants to become an innovator/ scientist. –– loves to spend time in the lap of the nature – strolling in the forest and swimming in the river. He wants to become a space scientist.
+
+Matched Innovation #2:
+Title: Modified broom with dust collector for cleaning ceiling
+Duplication Score: 88%
+URL: https://nif.org.in/innovation/modified-broom-with-dust-collector-for-cleaning-ceiling/1118
+Why duplicate: Both use a ceiling-cleaning stick/broom with an inverted umbrella-shaped attachment placed below the cleaning head to collect falling cobwebs/dust so it does not fall on the user.
+Description: While cleaning the ceiling with a broom, the dust falls on the person cleaning and on the ground. The idea is to have a broom with an inverted umbrella shaped attachment for collecting dust so that dust doesn’t fall on the person or ground, and can be easily collected. Swadha’s interests include swimming, playing badminton, software coding, painting and reading and he wants to become an innovator/ scientist. –– loves to spend time in the lap of the nature – strolling in the forest and swimming in the river. He wants to become a space scientist.
+
+
+─── Match #5 ───
+  Student: Gas Quantity And Leakage detecting device
+  CID: 25907.0 | State: Karnataka | Theme: Others
+  Problem: ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಬಳಸುವಾಗ ಗ್ಯಾಸ್ ಸಿಲಿಂಡರನಲ್ಲಿ ಖಾಲಿ ಆಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಗೊತ್ತಾಗುವುದಿಲ್ಲ ಹಾಗೂ ಅ ಅನಿಲಸೋರಿಕೆಯಾಗುವುದು ತಿಳಿಯದಿರುವುದು
+  Solution: ಈ ಉತ್ಪನ್ನವು ಿಲಿಂಡರ್‌ನಲ್ಲಿ ಖಾಲಿಯಾಗುವ ಅನಿಲದ ಪ್ರಮಾಣ ಹಾಗೂ ಸೋರಿಕೆಯನ್ನು ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆ ತಯಾರಿಸಲಾಗಿದೆ
+ ಉತ್ಪನ್ನದ ಕಾರ್ಯವಿಧಾನ
+ ಲೋಡ್ ಮೌಂಟ್ ಮೇಲೆಸಿಲಿಂಡರಿಟ್ಟಾಗ ಅದರ ಕೆಳಗಿರುವ ಲೊಡ್ ಸೇಲ್ ಒತ್ತಡವನ್ನು HX711amplifier ಗೆ ಕಳುಹಿಸುತ್ತದೆಅಲ್ಲಿಂದ aurdino nano ಗೆ ಕಳುಹಿಸಿದರೆ ಅದು ವಿದ್ಯುತ್ ಸಂಕೇತಗಳಾಗಿ ಪರಿವರ್ತನೆಗೊಂಡು ಎಲ್ಸಿಡಿ ಡಿಸ್ಪ್ ಗೆ ರವಾನಿಸಿದಾಗ ಆ ಪರದೆಯ ಮೇಲೆ ಸಿಲಿಂಡರ್ ನಲ್ಲಿರುವ ಅನಿಲದ ಪ್ರಮಾಣವನ್ನುಶೇಕಡವಾರು ರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ ಹಾಗೂಏನಾದರೂ ಸಿಲಿಂಡರ್ ಹಾಗೂಸ್ಟೌನಿಂದ ಅನಿಲ ಸೋರಿಕೆ ಆದರೆ ಸುಲಭವಾಗಿ ಅರಿಯುವಂತೆಈ ಉಪಕರಣದಲ್ಲಿ ಅಳವಡಿಸಿರುವ ಗ್ಯಾಸ್ ಸೆನ್ಸರ್ ಆ ಅನಿಲವನ್ನು ಹೀರಿಕೊಂಡು ತಕ್ಷಣವೇ ಬಜಾರ್ ನಲ್ಲಿ ಶಬ್ದವನ್ನು ಉಂಟು ಮಾಡಿ ಎಲ್ಇಡಿ ವಿದ್ಯುತ್ ದೀಪ ಬೆಳಗುತ್ತದೆ ಇದರಿಂದ ಅನಿಲ ಸೋರಿಕೆಯಾಗಿದೆ ಎಂದು ಸುಲಭವಾಗಿ ತಿಳಿಯಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ ಇದರಿಂದ ಆಗುವ ಅವಘಡವನ್ನು ತಪ್ಪಿಸಲು ಸಹಾಯಕವಾಗಿದೆ
+
+Matched Innovation #1:
+Title: LPG Exhausting Indicator
+Duplication Score: 88%
+URL: https://nif.org.in/innovation/LPG-Exhausting-Indicator/413
+Why duplicate: Both use the same core mechanism of measuring gas-cylinder weight to estimate remaining LPG quantity and indicate when the cylinder is nearing empty.
+Description: An electronic device that informs the user that the LPG in the gas cylinder is going to exhaust. When the weight of the cyclinder decreases beyond a certain fixed weight, the signal gets activated
+
+
+─── Match #6 ───
+  Student: Medical band
+  CID: 8980.0 | State: Kerala | Theme: Smart and Resilient Communities
+  Problem: ഈ മെഡിക്കൽ ബാൻഡ് ഉപയോഗിച്ച് ഇത് ധരിച്ചിരിക്കുന്ന ആൾ ഇപ്പോൾ എവിടെയാണ് എന്നുള്ള ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു മറവി രോഗമുള്ള ആൾക്കാർ വീട്ടിൽ നിന്ന് പുറത്തേക്ക് പോകുമ്പോൾ വീട്ടുകാർക്ക് ഈ ബാൻഡ് മുഖേന അവരുടെ കറക്റ്റ് ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതു ഫോണിൽ കാണാവുന്നതാണ് അതിനുവേണ്ടി ഇതിൽ ജിപിഎസ് ട്രാക്കറും സിം കാർഡും വരുന്നുണ്ട് സിം കാർഡ് കൊടുത്തിരിക്കുന്നത് എത്ര ദൂരത്ത് പോയാലും എളുപ്പം ട്രാക്ക് ചെയ്യാൻ വേണ്ടിയിട്ടും കൂടിയാണ് ഇത് സ്കൂളിൽ പോകുന്ന കുട്ടികൾക്കും ഉപയോഗിക്കാൻ സാധിക്കുന്നതാണ് സ്കൂളിൽ പോകുന്ന കുട്ടികൾ ഇപ്പോൾ എവിടെ എത്തി എന്ന് മനസ്സിലാക്കാം കൂടാതെ രോഗിക്ക് മരുന്ന് കഴിക്കാൻ സമയമായാൽ ഒരു അലാറം പോലെ ഇത് ഓർമ്മിപ്പിക്കുന്നു അതിനുവേണ്ടി ബ്ലൂടൂത്ത് വഴി ഫോണിൽ കണക്ട് ചെയ്യുക ഇതിന്റെ വെബ്സൈറ്റിൽ കയറി മരുന്നു കഴിക്കേണ്ട സമയം അതിൽ സെറ്റ് ചെയ്യാവുന്നതാണ് രോഗിക്ക് പെട്ടെന്ന് അസുഖം കൂടുകയോ അല്ലെങ്കിൽ വേറെ എന്തെങ്കിലും അടിയന്തര അവസ്ഥ ഉണ്ടാവുകയാണെങ്കിൽ ഇതിൽ ഉപയോഗിച്ചിരിക്കുന്ന സിം കാർഡ് മുഖേന ഇത് ഡോക്ടറെയും വീട്ടുകാരെയും അറിയിക്കുന്നു കൂടാതെ വേറെ കുറെ ഉപയോഗങ്ങളുണ്ട്.
+  Solution: മറവിരോഗം ഉള്ള ആളുകളെ വീട്ടുകാർ പുറത്തേക്ക് വിടാൻ ഭയക്കുന്നു അതിന്റെ കാരണം അന്വേഷിച്ചപ്പോഴാണ് അവരുടെ ഈ രോഗം കാരണ വീട്ടുകാർ ഭയക്കുന്നത് എന്ന് മനസ്സിലാക്കാൻ സാധിച്ചത് അതിനുവേണ്ടി ഒരു പ്രതിവിധി എന്ന രീതിയിൽ ആണ് ഈ മെഡിക്കൽ ബാൻഡ് ഞങ്ങൾ കൊണ്ടുവന്നത് ഇത് ഉപയോഗിച്ച് രോഗികൾ പുറത്തേക്ക് പോകുമ്പോൾ അവർ ഇപ്പോൾ എവിടെയാണെന്ന് ട്രാക്ക് ചെയ്യാൻ വേണ്ടി ജിപിഎസ് ട്രാക്കറും സിം കാർഡും ഉപയോഗിച്ച് നമുക്ക് ഇവരുടെ ലൊക്കേഷൻ മനസ്സിലാക്കാൻ സാധിക്കുന്നു ഇതിൽ സിം കാർഡ് കൊടുത്തിരിക്കുന്നതിന്റെ ഒരു ഉപയോഗം എത്ര ദൂരം പോയാലും അവരുടെ ലൊക്കേഷൻ ട്രാക്ക് ചെയ്യാൻ പറ്റും എന്നതാണ് കൂടാതെ മരുന്ന് കഴിക്കാൻ മറക്കുമ്പോൾ ഒരു അലാറം പോലെ രോഗിയെ ഓർമ്മിപ്പിക്കുന്നു കൂടാതെ രോഗിയുടെ അസുഖം കൂടുകയോ മറ്റു ചെയ്താണ് ഡോക്ടറെയും വീട്ടുകാരെയും നോട്ടിഫിക്കേഷൻ മുഖേന രോഗി വീട്ടിലേക്കുള്ള വഴി മറന്നാൽ ആ ബാങ്കിൽ അമർത്തിക്കഴിഞ്ഞാൽ വീട്ടുകാരുടെ ഫോണിലേക്ക് നോട്ടിഫിക്കേഷൻ നൽകുന്നു സിം കാർഡ് മുഖേനയാണ് ഇതെല്ലാം ചെയ്യുന്നത് കൂടാതെ സെൻസറും ബ്ലൂടൂത്ത് വഴി ഫോണിലേക്ക് കണക്ട് ചെയ്തു മരുന്നു കഴിക്കേണ്ട സമയം രേഖപ്പെടുത്താവുന്നതാണ്.
+
+Matched Innovation #1:
+Title: Smart wrist band for elderly
+Duplication Score: 92%
+URL: https://nif.org.in/innovation/smart-wrist-band-for-elderly/993
+Why duplicate: Both describe a wearable wrist band using GPS-based tracking for Alzheimer/memory-loss patients, medicine reminders, an SOS/emergency alert function, and notifications to family/caregivers through connected communication features.
+Description: Raghul has developed a smart wrist band for the elderly where has integrated a fall alert, medicine reminder, pulse rate monitor, a SOS button, GPS based Alzheimer patient tracking system and some other functionalities helpful for the elderly. He likes to read books and draw cartoons. He keeps a note of all the innovative ideas in a note book along with their sketches. Raghul aims to become an innovator and commercialise innovative products that make the lives of people more comfortable.
+
+Matched Innovation #2:
+Title: Guiding system for Alzheimer patient if they get lost
+Duplication Score: 84%
+URL: https://nif.org.in/innovation/guiding-system-for-alzheimer-patient-if-they-get-lost/979
+Why duplicate: Both ideas explicitly use a wearable device with GPS and an alert/SOS feature to track and help Alzheimer or memory-loss patients when they wander away or lose their way.
+Description: Reshma's idea is about a guidance system for Alzheimer patient using which they can find their way home or alert his/her family or take assistance from any passer-by, if they lose their way. This would be a wearable device equipped with a GPS and a SOS button. She enjoys drawing landscapes and desires to become a veterinarian. Young Reshma considers Indira Gandhi as her idol and wants to become a strong independent woman like her.
+
+
+─── Match #7 ───
+  Student: SLOPING STAIR ON GATE OF TRAIN COACH
+  CID: 8093.0 | State: Madhya Pradesh | Theme: Others
+  Problem: ट्रेन में चढ़ते उतरते समय कई बार दुर्घटनाएं हो जाती हैं तथा खासकर बुजुर्ग दिव्यांग व बच्चों को बहुत परेशानी होती है पता रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए और बुजुर्ग दिव्यांग व बच्चों को उतारने में आसानी हो एवं होने वाली दुर्घटनाओं से बचा जा सके साथ ही भारी सामान को उतारने में भी आसानी होगी
+  Solution: रेलगाड़ी के प्लेटफार्म पर रुकने के उपरांत हर कोच के एक दरवाजे पर जहां एक बजर के साथ इंडिकेटर लगा हो एक स्लोप निकले जिसे प्लेटफार्म और ट्रेन के मध्य स्थित अंतराल खत्म हो जाए
+
+Matched Innovation #1:
+Title: Drawbridge door for trains
+Duplication Score: 93%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/858
+Why duplicate: Both propose that when a train stops, the coach door/stair area deploys as a ramp/sloping bridge to eliminate the platform-train gap and make boarding/alighting easier for elderly, disabled people, children, and luggage.
+Description: Considering how the elderly, children and the disabled find it uncomfortable to board the train with their luggage, students Ram and Nimisha have suggested the idea of a drawbridge door for trains. Conventionally, the railway station platforms are much lower in height than the train bogie’s stairs. The students have suggested that the drawbridge door, when opened onto the railway platforms, act like a ramp, thus making it easy for passengers to walk aboard the train with their luggage. Ram Akash, who is from Kanyakumari, travels a lot by train, including the metro and local trains. During these journeys, he not only saw the difficulty that people faced while boarding the train but also observed thatsome passengers used to sit or stand on the steps of the moving train, which is quite dangerous.“This made me think of a drawbridge door that opened only at stations, thus making it safer,” says Ram, wholikes to stay updated about the latest gadgets, watch movies and wrestling on television and play video games.“I am very motivated and would like to continue striving and achieving in my life,” says the young innovator.
+
+Matched Innovation #2:
+Title: Drawbridge door for trains
+Duplication Score: 93%
+URL: https://nif.org.in/innovation/drawbridge-door-for-trains/857
+Why duplicate: Both ideas use the same core mechanism: a train-mounted ramp/sloping bridge that extends after stopping to bridge the gap/height difference between coach and platform.
+Description: Considering how the elderly, children and the disabled find it uncomfortable to board the train with their luggage, students Ram and Nimisha have suggested the idea of a drawbridge door for trains. Conventionally, the railway station platforms are much lower in height than the train bogie’s stairs. The students have suggested that the drawbridge door, when opened onto the railway platforms, act like a ramp, thus making it easy for passengers to walk aboard the train with their luggage. Last year, Nimisha was travelling by train with her grandmother, who had a lot of difficulty boarding the train due to her old age. This situation inspired Nimisha to think of a drawbridge door that would open like a ramp on stations and make travel by train easier for the elderly. “My grandmother is no more but she would have been so happy and proud of my innovation and my achievement,” says Nimisha, whose brother inspires her the most. Her father is the personal secretary of a Member of Parliament while her other is a homemaker. Nimisha aspires to become a civil servant when she grows up. “Becoming a civil servant would serve as an ideal platform for me to serve the nation,” she says. Chemistry is her favourite subject and in her free time, she likes to dance, read and listen to music. Her approach to life is based on Albert Einstein’s quote: Imagination is more important than knowledge.
+
+
+─── Match #8 ───
+  Student: ಸ್ಮಾರ್ಟ್ ಡಸ್ಟ್ ಬಿನ್
+  CID: 42990.0 | State: Karnataka | Theme: Sustainable Development and Environment
+  Problem: ಶಹರದಲ್ಲಿ ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ ಒಂದು ಬಹುದೊಡ್ಡ ಸಮಸ್ಯೆಯಾಗಿದೆ ದೊಡ್ಡ ಶಹರಗಳಲ್ಲಿ ತ್ಯಾಜ್ಯಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು ದೊಡ್ಡ ಸಮಸ್ಯೆಯಾಗಿದೆ
+  Solution: ಈ ಮಾದರಿಯನ್ನು ತಯಾರಿಸಲು ಬಳಸಿದ ಉಪಕರಣಗಳು ಐ ಆರ್ ಸೆನ್ಸಾರ್ ರಿಲೇ ಮಾಡ್ಯೂಲ್ ಡಿಸಿ ಮೋಟಾರ್ ಟಚ್ ಸೆನ್ಸಾರ್ ಜಿ ಪಿ ಎಸ್ ಮುಂತಾದವುಗಳು ಈ ಮಾದರಿಯೂ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದರೆ ಶಹರದ ಯಾವುದೇ ಕಸದ ಡಬ್ಬಿ ತುಂಬಿದಾಗ ಅದು ನಗರಸಭೆಗೆ ಸ್ವಯಂ ಚಾಲಿತವಾಗಿ ಯಾವ ಪ್ರದೇಶದಲ್ಲಿ ಯಾವ ತ್ಯಾಜ್ಯದ ಸಂದೇಶ ಕಳುಹಿಸುತ್ತದೆ ನಂತರ ನಗರಸಭೆ ಸಿಬ್ಬಂದಿಗಳು ಆ ಸಂದೇಶವನ್ನು ಸ್ವಯಂ ಚಾಲಿತ ವಾಹನಕ್ಕೆ ಕಳುಹಿಸಿದಾಗ ನೇರವಾಗಿ ಜಿಪಿಎಸ್ ಸಿಸ್ಟಮ್ ಮುಖಾಂತರ ಯಾವ ಕಸದ ತೂ ಡಬ್ಬಿ ತುಂಬಿದೆ ಎಂದು ತಿಳಿದುಕೊಂಡು ಅದೇ ಡಬ್ಬಿಯ ಮುಂದೆ ಬಂದು ನಿಲ್ಲುತ್ತದೆ ಅವಾಗ ಅದರಲ್ಲಿರುವ ಸೆನ್ಸರ್ ವರ್ಕ್ ಮಾಡಿ ಆ ಡಬ್ಬಿಯ ಬಾಗಿಲು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಇದರಿಂದ ಆ ವಾಹನ ಕಸವನ್ನು ತುಂಬಿಕೊಂಡು ಹೋಗುತ್ತದೆ ಇದರಿಂದ ಆಗುವ ಉಪಯೋಗವೇನೆಂದರೆ ಈ ಸಾಧನವನ್ನು ಬಳಸಿ ನಮ್ಮ ಪರಿಸರ ಸ್ವಚ್ಛ ಮತ್ತು ಸುಂದರವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಬಹುದು ಮತ್ತು ಪರಿಸರ ಮಾಲಿನ್ಯದಿಂದ ಉಂಟಾಗುವ ರೋಗಗಳನ್ನು ನಿಯಂತ್ರಿಸಬಹುದು ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳಿಂದ ಉಂಟಾಗುವ ವಾಸನೆಯಿಂದ ಜನರು ಮುಕ್ತಿ ಪಡೆಯಬಹುದು ಈ ರೀತಿಯಾಗಿ ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳನ್ನು ನಾವು ವಿಲೇವಾರಿ ಈ ರೀತಿಯಾಗಿ ನಿರುಪಯುಕ್ತ ವಸ್ತುಗಳನ್ನು ನಾವು ವಿಲೇವಾರಿ ಮಾಡಿದರೆ ಆರೋಗ್ಯಯುಕ್ತ ಸಮಾಜವನ್ನು ಕಟ್ಟಬಹುದು ಇದರಿಂದ ಸಮಾಜದ ಆರೋಗ್ಯದ ಮೇಲೆ ಕೆಟ್ಟ ಪರಿಣಾಮ ಬೀಳುವುದನ್ನು ತಡೆಯಬಹುದು
+
+Matched Innovation #1:
+Title: Innovative dustbin
+Duplication Score: 88%
+URL: https://nif.org.in/innovation/innovative-dustbin/861
+Why duplicate: Both describe a smart dustbin that detects when it is full and automatically sends a message to the municipality/municipal staff for waste collection.
+Description: Concerned by the sight of overflowing garbage bins, the three friends have come up with an idea of a dustbin with separate slots for bio-degradable and non bio-degradable waste with a message sending facility to the municipality once dustbin is filled up to a preset level. While walking on the streets, Shivani used to see overflowing dustbins, with waste scattered all around them. She thought of creating a dustbin with separate, yet attached slots, for different types of waste. She pitched this idea to her friends, Prem and Ankush, who, too,had witnessed the same plight of dustbins many times. The three students began work on their innovative dustbin project and divided work on the idea among them.While Shivani worked on the basic idea of a dustbin, Ankush worked on the segregation part. Prem worked on the decomposition process. When they grow up, the three friends want to be in a profession that would help as many people as possible. While Shivani wants to be a teacher, Prem wants to be an electrical engineer and Ankush wants to become a doctor. “I want to become a teacher so that I can help the future generation understand the right from the wrong. I will also work at getting more respect for women,” says Shivani, who likes to learn new things like riding a bike or playing chess. Her father is a welding worker and mother is a homemaker. She has a younger brother. Prem has a dream of taking India to newer heights. “My interest is to read books, play cricket and badminton and practice karate. I also like to watch wrestling on television,” says Prem, whose father works with a plastic manufacturing company while his mother is a homemaker. He has a younger sister. In his free time, Ankush likes to solve quizzes in Maths and Physics. He also likes to read books and play cricket, volleyball and other outdoor games. “I want to become a doctor because I want to help the poor with free medicine and treatment,” says Ankush, whose father works in a steel company. His mother does sewing work at a company and he has an elder brother.
+
+
+─── Match #9 ───
+  Student: Smart Pill-Reminder Water Bottle
+  CID: IF_5 | State: Telangana | Theme: Health and Well-being
+  Problem: Many people, especially elderly individuals and those with medical conditions, forget to take their medicines on time. This can affect their health. Also, carrying both a water bottle and a pillbox separately can be inconvenient.
+  Solution: The Smart Pill-Reminder Water Bottle is a special water bottle that helps people remember to take their medicines on time. It has small compartments to store different pills, so users don’t need to carry a separate pillbox. The bottle also has a built-in timer and alarm that reminds the user when it’s time to take their medicine by making a sound, vibrating, or lighting up. This makes it very useful for elderly people and those with medical conditions who often forget their medication. The bottle is easy to carry, safe for drinking water, and simple to clean, making it a convenient solution for daily use at home, work, or while traveling.
+
+Matched Innovation #1:
+Title: Watch with medicine delivery system
+Duplication Score: 83%
+URL: https://nif.org.in/innovation/watch-with-medicine-delivery-system/867
+Why duplicate: Both ideas combine medicine storage compartments with a built-in timed reminder/alarm in a portable personal-use object so users can carry medicines and get alerted when it is time to take them.
+Description: A large number of people, especially the old,  who are prescribed medication, forget to take it them on time. Two students—Navjot  and Vaishnavi—have individually suggested the idea of a watch, which can store  and timely deliver the appropriate dose of medicine to the person. For VaishnaviPatra,  it was her own experience of forgetting to take medicines whenever she was  unwell, which inspired her to innovate. She has suggested a  computerised wristwatch with slots on the strap. The slots will be  rectangular-shaped pockets that will hold the tablets and the screen on the  dial will show the time to take these medicines. The watch will alert the user  through beeps when it is time to take the medication and also when the slots  need to be refilled. Vaishnavi lives with  her father, an assistant general manager at a company, mother, who is an  entrepreneur and a younger sister. She enjoys performing  contemporary dance and likes to play basketball. “I want to become a  psychiatrist and help teenagers and adolescents facing a difficult time,” says  Vaishnavi.
+
+Matched Innovation #2:
+Title: Watch with medicine delivery system
+Duplication Score: 82%
+URL: https://nif.org.in/innovation/watch-with-medicine-delivery-system/866
+Why duplicate: Both ideas use the same core mechanism of integrating pill storage and scheduled medicine reminders into a single portable object carried by the user.
+Description: A large number of people, especially the old,  who are prescribed medication, forget to take it them on time. Two students—Navjot  and Vaishnavi—have individually suggested the idea of a watch, which can store  and timely deliver the appropriate dose of medicine to the person. Navjot came up with the idea after seeing her  friend, who suffers from asthma, forget her inhaler. The friend was in great  distress after she got an attack and had forgotten to carry the inhaler that  facilitates easy breathing. “It was at that moment that I promised myself  to work towards something that will make life easier for asthma patients. I kept  thinking and came up with the idea of a wrist watch that will help patients  carry their medications and remind them to have have it on time,” says Navjot, who  is fascinated by chemistry and aspires to become a research analyst. “Chemistry has a huge unexplored area and if  I get the right opportunity, I would like tofulfil my passion for creating  things, which would make life easier for everyone. I would concentrate on everyday  problems and will try my best to find innovative and creative solutions,” says  Navjot. The daughter of a serviceman,Navjotaims to  acquire different qualities of her role models. She looks up to Swami  Vivekananda for motivation, learns how to fly with roots under the soil from the  life of Dr APJ Abdul Kalam, wants to imbibe how to be passionate and patriotic from  Bhagat Singh and is inspired by the qualities of determination fromThomas  Edison and Napoleon Bonaparte.Navjot has a younger brother and her mother is a  homemaker. “I aim to become an asset for those who  believe in me. I am also thankful to all my teachers,especially my class  teacher Mrs Savita, for believing in me, for helping me at every instance and  correcting me whenever I was wrong,” says Navjot, who takes a deep interest in  public speaking and is a keen observer of nature. In her free time, she likes  to paint nature in its colourful hues.
+
+
+─── Match #10 ───
+  Student: Things sanotijation with uv l d lights
+  CID: IF_15 | State: Telangana | Theme: Other
+  Problem: 
+  Solution: నేను మొదట మా. గైడ్ టీచర్ సహాయంతో కొన్ని uv led lights మరియు ఒక లంచ్ బ్యాగ్ కొన్ని తెచ్చుకున్నారు లంచ్ బ్యాగ్లో‌ uv led light ను క్రింద రెండు వరుసలలో అమర్చాను అలాగే పైన ఒక వరుస uv LED light ను అమర్చాను uv led light శ్రేణి సంధానంలో ఒక eleetrrme kit కు అమర్చి దాని నుండి ఒక USB వైరును బయటకు వదిలాను uv light on/of కోసం ఒక switch ను కూడా అమర్చాను ఇప్పుడు USB  నీ cell phone charger కు మనం కనెక్ట్ చేసి switch on చేసినట్లయితే uv light on  అయి అవి వస్తువుల మీద పడినట్లయితే‌ వస్తువులపై ఉండే బ్యాక్టీరియా. మరియు వైరస్ లు చనిపోతాయి uv rays శరీరం పై పడకుండా ఎల్లప్పుడూ బ్యాగ్ కు ‌‌‌మూసివేయడానికి ఒక zip ను అమర్చాను వస్తువులను. అందులో పెట్టి USB కనెక్ట్ చేసిన తర్వాత బ్యాగ్ కు అమర్చిన on/of botton on చేసినట్లయితే. Uv led light on   అవుతుంది అందువలన‌ మనకు ఎటువంటి అపాయం ఉండదు
+
+Matched Innovation #1:
+Title: Note sterilizing machine in ATM
+Duplication Score: 89%
+URL: https://nif.org.in/innovation/note-sterilizing-machine-in-atm/984
+Why duplicate: Both describe a closed container/chamber using UV-C light/UV LEDs to sterilize objects placed inside while keeping the UV radiation enclosed for safety.
+Description: The three friends have conceived an idea of having three types of sterilizing devices with UV-C light to sterilise currency notes in an ATM. The first device sterilises the currency notes being withdrawn, the second one sterilises the notes being deposited while the third one is a stand along device not attached to the ATM, which can sterilise any other currency notes without using the ATM. Anudh has interests in science, especially in chemistry and biology apart from astronomy. He is an artist and also plays harmonium, tabla, keyboard, etc apart from outdoor sports like football and lawn tennis. Though he has a lot of interest in astronomy, he wants to become a doctor. Avnith, twin brother of Anudh, likes to collect stamps of different countries. He has interests in mathematics, chemistry and astrobiology and likes adventurous activities like safari, river rafting, paragliding, hiking etc. During his leisure time, he likes to play lawn tennis. He wants to become a Mechanical Engineer. Kaustubh like mathematics a lot and can work on Abacus really well. He wants to become either a doctor or a chartered accountant.
+
